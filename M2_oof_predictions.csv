@@ -1,0 +1,2401 @@
+row_id,id,vote_2019,.pred_class
+1,Fold4,Conservative,Conservative
+2,Fold1,Labour,Labour
+3,Fold2,Labour,Labour
+4,Fold5,Conservative,Conservative
+5,Fold3,Conservative,Conservative
+6,Fold5,Liberal Democrat,Labour
+8,Fold5,Labour,Conservative
+9,Fold2,Conservative,Liberal Democrat
+10,Fold2,Labour,Labour
+11,Fold1,Conservative,Conservative
+13,Fold5,Labour,Labour
+14,Fold4,Liberal Democrat,Conservative
+15,Fold3,Conservative,Conservative
+17,Fold1,Labour,Labour
+20,Fold4,Liberal Democrat,Liberal Democrat
+21,Fold5,Labour,Liberal Democrat
+23,Fold5,Conservative,Conservative
+24,Fold2,Conservative,Labour
+25,Fold1,Conservative,Conservative
+26,Fold5,Liberal Democrat,Conservative
+27,Fold2,Labour,Conservative
+29,Fold2,Liberal Democrat,Liberal Democrat
+30,Fold3,Labour,Labour
+31,Fold5,Labour,Labour
+32,Fold2,Labour,Labour
+33,Fold1,Conservative,Conservative
+34,Fold4,Liberal Democrat,Liberal Democrat
+35,Fold1,Labour,Labour
+36,Fold5,Conservative,Conservative
+37,Fold3,Conservative,Conservative
+38,Fold5,Labour,Labour
+39,Fold1,Labour,Labour
+40,Fold3,Conservative,Conservative
+41,Fold1,Labour,Liberal Democrat
+42,Fold3,Conservative,Conservative
+43,Fold4,Liberal Democrat,Liberal Democrat
+44,Fold4,Conservative,Conservative
+46,Fold3,Liberal Democrat,Liberal Democrat
+47,Fold5,Labour,Labour
+48,Fold3,Conservative,Conservative
+49,Fold5,Conservative,Conservative
+50,Fold2,Liberal Democrat,Conservative
+51,Fold4,Liberal Democrat,Conservative
+52,Fold1,Conservative,Liberal Democrat
+53,Fold2,Liberal Democrat,Conservative
+55,Fold1,Conservative,Conservative
+56,Fold5,Labour,Labour
+58,Fold4,Labour,Labour
+59,Fold5,Liberal Democrat,Liberal Democrat
+61,Fold2,Liberal Democrat,Liberal Democrat
+62,Fold1,Labour,Conservative
+63,Fold5,Liberal Democrat,Labour
+64,Fold2,Labour,Labour
+65,Fold4,Liberal Democrat,Labour
+70,Fold3,Labour,Conservative
+72,Fold3,Labour,Labour
+74,Fold5,Conservative,Liberal Democrat
+75,Fold1,Liberal Democrat,Conservative
+76,Fold2,Conservative,Liberal Democrat
+78,Fold1,Conservative,Labour
+79,Fold2,Liberal Democrat,Labour
+80,Fold2,Labour,Liberal Democrat
+81,Fold5,Labour,Labour
+82,Fold2,Conservative,Labour
+83,Fold3,Labour,Conservative
+84,Fold1,Liberal Democrat,Conservative
+85,Fold4,Liberal Democrat,Labour
+86,Fold2,Conservative,Conservative
+88,Fold5,Conservative,Conservative
+89,Fold1,Conservative,Liberal Democrat
+90,Fold5,Liberal Democrat,Liberal Democrat
+91,Fold5,Conservative,Conservative
+93,Fold5,Labour,Labour
+95,Fold1,Labour,Labour
+97,Fold5,Conservative,Labour
+98,Fold4,Labour,Conservative
+100,Fold2,Labour,Labour
+101,Fold2,Liberal Democrat,Liberal Democrat
+102,Fold2,Conservative,Conservative
+103,Fold3,Conservative,Conservative
+104,Fold5,Conservative,Conservative
+105,Fold3,Liberal Democrat,Labour
+106,Fold3,Liberal Democrat,Liberal Democrat
+107,Fold3,Liberal Democrat,Liberal Democrat
+108,Fold3,Liberal Democrat,Liberal Democrat
+109,Fold1,Liberal Democrat,Liberal Democrat
+110,Fold2,Liberal Democrat,Liberal Democrat
+112,Fold3,Conservative,Labour
+115,Fold5,Labour,Labour
+116,Fold3,Liberal Democrat,Liberal Democrat
+117,Fold3,Conservative,Liberal Democrat
+118,Fold2,Liberal Democrat,Liberal Democrat
+119,Fold1,Labour,Conservative
+120,Fold3,Conservative,Conservative
+121,Fold3,Labour,Labour
+122,Fold1,Labour,Conservative
+123,Fold1,Liberal Democrat,Liberal Democrat
+125,Fold3,Conservative,Conservative
+128,Fold5,Conservative,Labour
+130,Fold3,Conservative,Conservative
+131,Fold2,Labour,Labour
+132,Fold5,Liberal Democrat,Labour
+133,Fold3,Labour,Liberal Democrat
+134,Fold3,Liberal Democrat,Conservative
+137,Fold1,Labour,Labour
+139,Fold5,Labour,Liberal Democrat
+141,Fold2,Conservative,Conservative
+142,Fold4,Labour,Labour
+143,Fold3,Conservative,Conservative
+144,Fold1,Labour,Labour
+145,Fold3,Conservative,Labour
+147,Fold3,Liberal Democrat,Liberal Democrat
+148,Fold3,Liberal Democrat,Liberal Democrat
+149,Fold1,Labour,Labour
+150,Fold1,Labour,Labour
+151,Fold4,Labour,Labour
+152,Fold4,Conservative,Conservative
+155,Fold1,Conservative,Conservative
+157,Fold5,Liberal Democrat,Liberal Democrat
+158,Fold3,Labour,Labour
+160,Fold2,Labour,Liberal Democrat
+161,Fold1,Labour,Liberal Democrat
+162,Fold4,Labour,Liberal Democrat
+164,Fold4,Liberal Democrat,Liberal Democrat
+165,Fold3,Labour,Labour
+166,Fold5,Conservative,Liberal Democrat
+167,Fold4,Labour,Labour
+168,Fold5,Conservative,Conservative
+169,Fold1,Liberal Democrat,Conservative
+170,Fold4,Liberal Democrat,Labour
+171,Fold2,Conservative,Conservative
+172,Fold1,Conservative,Labour
+173,Fold1,Liberal Democrat,Liberal Democrat
+174,Fold5,Liberal Democrat,Liberal Democrat
+175,Fold2,Conservative,Conservative
+176,Fold4,Conservative,Conservative
+177,Fold3,Liberal Democrat,Conservative
+178,Fold5,Labour,Labour
+179,Fold2,Liberal Democrat,Conservative
+180,Fold3,Labour,Labour
+182,Fold4,Conservative,Conservative
+183,Fold3,Conservative,Conservative
+186,Fold1,Conservative,Labour
+187,Fold4,Conservative,Conservative
+188,Fold1,Labour,Liberal Democrat
+189,Fold5,Labour,Labour
+190,Fold4,Labour,Labour
+191,Fold3,Conservative,Conservative
+192,Fold1,Labour,Labour
+193,Fold4,Conservative,Conservative
+194,Fold5,Liberal Democrat,Labour
+195,Fold2,Labour,Labour
+196,Fold3,Liberal Democrat,Conservative
+198,Fold3,Conservative,Liberal Democrat
+199,Fold5,Liberal Democrat,Liberal Democrat
+200,Fold2,Labour,Liberal Democrat
+201,Fold4,Liberal Democrat,Labour
+202,Fold5,Liberal Democrat,Liberal Democrat
+203,Fold5,Conservative,Conservative
+204,Fold3,Labour,Labour
+205,Fold2,Labour,Conservative
+206,Fold3,Labour,Labour
+207,Fold1,Conservative,Labour
+208,Fold2,Labour,Labour
+209,Fold5,Labour,Labour
+210,Fold2,Conservative,Conservative
+212,Fold2,Labour,Liberal Democrat
+213,Fold5,Labour,Labour
+215,Fold4,Conservative,Conservative
+216,Fold1,Liberal Democrat,Liberal Democrat
+217,Fold3,Conservative,Conservative
+218,Fold1,Liberal Democrat,Conservative
+219,Fold4,Labour,Conservative
+220,Fold5,Conservative,Conservative
+221,Fold3,Labour,Liberal Democrat
+222,Fold1,Conservative,Conservative
+223,Fold3,Conservative,Conservative
+225,Fold2,Liberal Democrat,Liberal Democrat
+226,Fold1,Liberal Democrat,Liberal Democrat
+227,Fold5,Liberal Democrat,Liberal Democrat
+228,Fold3,Labour,Labour
+229,Fold3,Labour,Labour
+230,Fold2,Conservative,Liberal Democrat
+231,Fold1,Labour,Labour
+232,Fold5,Liberal Democrat,Liberal Democrat
+233,Fold3,Liberal Democrat,Liberal Democrat
+234,Fold4,Liberal Democrat,Liberal Democrat
+235,Fold5,Labour,Conservative
+237,Fold4,Liberal Democrat,Liberal Democrat
+238,Fold3,Liberal Democrat,Liberal Democrat
+240,Fold1,Labour,Labour
+241,Fold1,Labour,Conservative
+242,Fold3,Labour,Labour
+243,Fold3,Liberal Democrat,Conservative
+244,Fold4,Conservative,Conservative
+246,Fold3,Conservative,Conservative
+248,Fold1,Labour,Labour
+249,Fold1,Labour,Conservative
+250,Fold2,Liberal Democrat,Liberal Democrat
+252,Fold2,Labour,Labour
+254,Fold5,Liberal Democrat,Conservative
+255,Fold5,Conservative,Conservative
+256,Fold4,Liberal Democrat,Labour
+257,Fold3,Labour,Labour
+258,Fold4,Conservative,Conservative
+259,Fold2,Labour,Conservative
+260,Fold5,Liberal Democrat,Labour
+261,Fold2,Conservative,Conservative
+262,Fold5,Liberal Democrat,Liberal Democrat
+264,Fold4,Liberal Democrat,Liberal Democrat
+265,Fold3,Liberal Democrat,Liberal Democrat
+266,Fold2,Labour,Liberal Democrat
+267,Fold2,Liberal Democrat,Liberal Democrat
+268,Fold5,Labour,Labour
+270,Fold2,Conservative,Conservative
+271,Fold1,Liberal Democrat,Conservative
+274,Fold4,Liberal Democrat,Liberal Democrat
+275,Fold3,Liberal Democrat,Labour
+280,Fold1,Liberal Democrat,Conservative
+281,Fold4,Labour,Liberal Democrat
+282,Fold1,Labour,Labour
+284,Fold2,Labour,Labour
+285,Fold3,Conservative,Conservative
+286,Fold4,Liberal Democrat,Conservative
+287,Fold4,Liberal Democrat,Liberal Democrat
+289,Fold3,Liberal Democrat,Labour
+290,Fold5,Conservative,Conservative
+291,Fold2,Liberal Democrat,Liberal Democrat
+292,Fold5,Conservative,Labour
+293,Fold3,Conservative,Conservative
+294,Fold3,Labour,Labour
+295,Fold3,Conservative,Liberal Democrat
+298,Fold2,Liberal Democrat,Liberal Democrat
+299,Fold2,Liberal Democrat,Liberal Democrat
+300,Fold5,Liberal Democrat,Liberal Democrat
+301,Fold3,Liberal Democrat,Conservative
+302,Fold3,Liberal Democrat,Liberal Democrat
+303,Fold5,Liberal Democrat,Liberal Democrat
+304,Fold1,Liberal Democrat,Liberal Democrat
+306,Fold2,Labour,Conservative
+307,Fold2,Conservative,Conservative
+308,Fold1,Conservative,Conservative
+309,Fold2,Labour,Labour
+310,Fold5,Conservative,Conservative
+311,Fold2,Conservative,Conservative
+314,Fold2,Labour,Conservative
+315,Fold4,Liberal Democrat,Liberal Democrat
+317,Fold1,Liberal Democrat,Liberal Democrat
+318,Fold1,Labour,Liberal Democrat
+319,Fold3,Labour,Labour
+320,Fold4,Conservative,Conservative
+321,Fold3,Conservative,Conservative
+322,Fold3,Labour,Labour
+323,Fold3,Conservative,Conservative
+324,Fold1,Labour,Conservative
+325,Fold5,Liberal Democrat,Liberal Democrat
+326,Fold2,Labour,Labour
+327,Fold4,Labour,Liberal Democrat
+328,Fold4,Liberal Democrat,Liberal Democrat
+329,Fold2,Liberal Democrat,Liberal Democrat
+330,Fold1,Conservative,Liberal Democrat
+331,Fold3,Conservative,Conservative
+333,Fold1,Liberal Democrat,Liberal Democrat
+334,Fold3,Labour,Labour
+335,Fold3,Liberal Democrat,Conservative
+336,Fold5,Conservative,Labour
+337,Fold5,Liberal Democrat,Conservative
+339,Fold2,Labour,Liberal Democrat
+340,Fold2,Labour,Labour
+342,Fold3,Labour,Labour
+343,Fold5,Liberal Democrat,Liberal Democrat
+344,Fold1,Liberal Democrat,Liberal Democrat
+345,Fold2,Liberal Democrat,Conservative
+346,Fold2,Labour,Labour
+347,Fold1,Conservative,Conservative
+348,Fold2,Liberal Democrat,Conservative
+349,Fold5,Labour,Labour
+351,Fold3,Liberal Democrat,Liberal Democrat
+352,Fold3,Conservative,Conservative
+353,Fold5,Conservative,Liberal Democrat
+355,Fold5,Conservative,Liberal Democrat
+356,Fold3,Conservative,Conservative
+357,Fold1,Liberal Democrat,Liberal Democrat
+358,Fold3,Labour,Labour
+359,Fold3,Labour,Liberal Democrat
+360,Fold1,Labour,Labour
+361,Fold2,Labour,Liberal Democrat
+363,Fold1,Liberal Democrat,Liberal Democrat
+364,Fold2,Labour,Conservative
+365,Fold5,Labour,Liberal Democrat
+366,Fold1,Conservative,Conservative
+369,Fold3,Labour,Labour
+370,Fold1,Conservative,Labour
+373,Fold5,Conservative,Liberal Democrat
+375,Fold4,Liberal Democrat,Liberal Democrat
+376,Fold1,Liberal Democrat,Liberal Democrat
+378,Fold5,Labour,Labour
+379,Fold2,Labour,Liberal Democrat
+380,Fold5,Labour,Conservative
+381,Fold5,Conservative,Conservative
+382,Fold1,Liberal Democrat,Liberal Democrat
+383,Fold1,Liberal Democrat,Labour
+387,Fold2,Liberal Democrat,Liberal Democrat
+388,Fold5,Conservative,Conservative
+390,Fold3,Liberal Democrat,Liberal Democrat
+391,Fold5,Labour,Liberal Democrat
+392,Fold4,Liberal Democrat,Liberal Democrat
+393,Fold2,Labour,Labour
+394,Fold5,Conservative,Liberal Democrat
+396,Fold4,Liberal Democrat,Conservative
+397,Fold2,Labour,Liberal Democrat
+398,Fold1,Liberal Democrat,Liberal Democrat
+402,Fold2,Conservative,Conservative
+403,Fold2,Labour,Labour
+404,Fold2,Labour,Labour
+405,Fold3,Liberal Democrat,Labour
+406,Fold2,Conservative,Conservative
+407,Fold5,Conservative,Conservative
+408,Fold4,Liberal Democrat,Conservative
+409,Fold5,Liberal Democrat,Conservative
+411,Fold1,Labour,Labour
+412,Fold1,Labour,Liberal Democrat
+413,Fold5,Labour,Labour
+415,Fold2,Liberal Democrat,Conservative
+416,Fold2,Labour,Labour
+417,Fold2,Labour,Labour
+418,Fold5,Liberal Democrat,Liberal Democrat
+419,Fold5,Labour,Liberal Democrat
+421,Fold4,Conservative,Labour
+422,Fold2,Conservative,Conservative
+423,Fold2,Liberal Democrat,Liberal Democrat
+424,Fold4,Liberal Democrat,Conservative
+425,Fold4,Liberal Democrat,Liberal Democrat
+426,Fold2,Labour,Labour
+427,Fold3,Liberal Democrat,Conservative
+428,Fold5,Conservative,Labour
+429,Fold4,Liberal Democrat,Liberal Democrat
+430,Fold4,Conservative,Conservative
+431,Fold3,Labour,Labour
+432,Fold4,Liberal Democrat,Liberal Democrat
+433,Fold3,Conservative,Conservative
+434,Fold2,Conservative,Conservative
+435,Fold2,Conservative,Conservative
+436,Fold2,Labour,Labour
+437,Fold5,Liberal Democrat,Liberal Democrat
+438,Fold5,Labour,Labour
+441,Fold1,Labour,Conservative
+442,Fold2,Liberal Democrat,Conservative
+443,Fold5,Conservative,Conservative
+444,Fold2,Conservative,Liberal Democrat
+445,Fold5,Conservative,Conservative
+446,Fold4,Liberal Democrat,Liberal Democrat
+447,Fold5,Labour,Labour
+448,Fold5,Liberal Democrat,Liberal Democrat
+449,Fold1,Conservative,Conservative
+450,Fold5,Labour,Liberal Democrat
+451,Fold1,Liberal Democrat,Liberal Democrat
+452,Fold2,Labour,Labour
+453,Fold5,Liberal Democrat,Liberal Democrat
+454,Fold5,Labour,Liberal Democrat
+455,Fold3,Liberal Democrat,Liberal Democrat
+456,Fold1,Conservative,Liberal Democrat
+457,Fold4,Conservative,Conservative
+458,Fold5,Labour,Labour
+459,Fold5,Labour,Liberal Democrat
+460,Fold2,Labour,Labour
+461,Fold2,Liberal Democrat,Liberal Democrat
+462,Fold1,Liberal Democrat,Conservative
+463,Fold1,Liberal Democrat,Conservative
+464,Fold3,Conservative,Conservative
+467,Fold2,Liberal Democrat,Conservative
+468,Fold4,Liberal Democrat,Liberal Democrat
+469,Fold5,Liberal Democrat,Conservative
+471,Fold3,Labour,Labour
+472,Fold2,Labour,Labour
+473,Fold3,Liberal Democrat,Labour
+474,Fold2,Conservative,Liberal Democrat
+475,Fold1,Liberal Democrat,Liberal Democrat
+476,Fold4,Liberal Democrat,Liberal Democrat
+477,Fold5,Liberal Democrat,Labour
+478,Fold1,Liberal Democrat,Labour
+479,Fold4,Labour,Labour
+480,Fold3,Labour,Liberal Democrat
+481,Fold5,Labour,Labour
+482,Fold4,Liberal Democrat,Conservative
+484,Fold5,Labour,Labour
+486,Fold1,Liberal Democrat,Labour
+487,Fold4,Liberal Democrat,Conservative
+488,Fold4,Labour,Liberal Democrat
+489,Fold2,Conservative,Labour
+490,Fold3,Labour,Liberal Democrat
+491,Fold4,Liberal Democrat,Liberal Democrat
+492,Fold3,Liberal Democrat,Conservative
+493,Fold5,Conservative,Liberal Democrat
+494,Fold4,Liberal Democrat,Liberal Democrat
+495,Fold5,Liberal Democrat,Liberal Democrat
+496,Fold1,Conservative,Conservative
+498,Fold2,Conservative,Labour
+499,Fold3,Labour,Labour
+500,Fold3,Labour,Labour
+501,Fold5,Liberal Democrat,Liberal Democrat
+502,Fold4,Liberal Democrat,Liberal Democrat
+503,Fold4,Conservative,Conservative
+505,Fold2,Labour,Liberal Democrat
+506,Fold3,Liberal Democrat,Liberal Democrat
+507,Fold4,Labour,Conservative
+508,Fold2,Conservative,Conservative
+509,Fold1,Conservative,Labour
+510,Fold5,Conservative,Conservative
+511,Fold2,Conservative,Conservative
+512,Fold3,Liberal Democrat,Liberal Democrat
+513,Fold5,Liberal Democrat,Liberal Democrat
+515,Fold1,Labour,Labour
+516,Fold2,Labour,Conservative
+517,Fold5,Liberal Democrat,Labour
+518,Fold2,Conservative,Conservative
+519,Fold4,Liberal Democrat,Conservative
+521,Fold3,Conservative,Conservative
+522,Fold5,Liberal Democrat,Liberal Democrat
+523,Fold1,Conservative,Conservative
+524,Fold2,Conservative,Conservative
+527,Fold2,Liberal Democrat,Liberal Democrat
+528,Fold1,Labour,Labour
+529,Fold1,Conservative,Conservative
+530,Fold1,Conservative,Conservative
+531,Fold5,Liberal Democrat,Liberal Democrat
+533,Fold4,Conservative,Conservative
+534,Fold3,Labour,Labour
+535,Fold3,Labour,Labour
+536,Fold3,Conservative,Labour
+537,Fold5,Labour,Labour
+538,Fold4,Liberal Democrat,Liberal Democrat
+539,Fold2,Conservative,Conservative
+541,Fold1,Conservative,Conservative
+542,Fold5,Conservative,Conservative
+543,Fold3,Labour,Labour
+544,Fold3,Conservative,Conservative
+546,Fold2,Labour,Labour
+547,Fold3,Conservative,Labour
+548,Fold1,Conservative,Liberal Democrat
+549,Fold4,Liberal Democrat,Labour
+550,Fold1,Labour,Labour
+551,Fold3,Labour,Liberal Democrat
+552,Fold5,Conservative,Labour
+554,Fold1,Conservative,Liberal Democrat
+555,Fold1,Labour,Labour
+556,Fold5,Conservative,Conservative
+558,Fold5,Liberal Democrat,Liberal Democrat
+560,Fold3,Labour,Labour
+561,Fold3,Labour,Labour
+562,Fold1,Liberal Democrat,Conservative
+563,Fold2,Conservative,Conservative
+564,Fold5,Conservative,Conservative
+565,Fold5,Conservative,Conservative
+566,Fold4,Labour,Labour
+567,Fold5,Liberal Democrat,Liberal Democrat
+569,Fold4,Conservative,Labour
+570,Fold3,Liberal Democrat,Liberal Democrat
+571,Fold3,Labour,Liberal Democrat
+572,Fold4,Liberal Democrat,Liberal Democrat
+575,Fold5,Conservative,Conservative
+576,Fold1,Liberal Democrat,Liberal Democrat
+578,Fold4,Conservative,Conservative
+580,Fold3,Conservative,Conservative
+581,Fold4,Conservative,Conservative
+583,Fold3,Labour,Labour
+584,Fold2,Labour,Conservative
+585,Fold5,Conservative,Conservative
+586,Fold4,Labour,Labour
+587,Fold4,Liberal Democrat,Liberal Democrat
+588,Fold1,Conservative,Conservative
+589,Fold5,Conservative,Liberal Democrat
+590,Fold3,Labour,Conservative
+591,Fold2,Conservative,Conservative
+592,Fold3,Labour,Labour
+593,Fold3,Conservative,Labour
+594,Fold2,Liberal Democrat,Liberal Democrat
+595,Fold2,Labour,Labour
+596,Fold1,Labour,Labour
+597,Fold2,Conservative,Conservative
+598,Fold2,Labour,Labour
+600,Fold1,Conservative,Conservative
+601,Fold1,Labour,Labour
+602,Fold3,Labour,Labour
+603,Fold1,Liberal Democrat,Labour
+604,Fold4,Labour,Conservative
+605,Fold3,Conservative,Conservative
+607,Fold2,Conservative,Conservative
+608,Fold1,Conservative,Conservative
+609,Fold4,Labour,Labour
+611,Fold3,Conservative,Conservative
+613,Fold4,Liberal Democrat,Liberal Democrat
+614,Fold4,Conservative,Labour
+618,Fold5,Conservative,Liberal Democrat
+619,Fold5,Conservative,Liberal Democrat
+621,Fold1,Labour,Labour
+622,Fold1,Liberal Democrat,Conservative
+623,Fold2,Conservative,Conservative
+624,Fold2,Liberal Democrat,Labour
+625,Fold5,Conservative,Labour
+627,Fold4,Conservative,Conservative
+628,Fold5,Liberal Democrat,Liberal Democrat
+630,Fold5,Liberal Democrat,Liberal Democrat
+632,Fold3,Liberal Democrat,Conservative
+633,Fold1,Liberal Democrat,Liberal Democrat
+635,Fold4,Liberal Democrat,Liberal Democrat
+636,Fold4,Conservative,Conservative
+637,Fold5,Conservative,Conservative
+638,Fold3,Labour,Labour
+639,Fold2,Labour,Labour
+640,Fold3,Labour,Labour
+641,Fold2,Liberal Democrat,Liberal Democrat
+642,Fold1,Conservative,Conservative
+643,Fold2,Conservative,Conservative
+644,Fold4,Liberal Democrat,Labour
+645,Fold5,Liberal Democrat,Liberal Democrat
+646,Fold4,Liberal Democrat,Conservative
+647,Fold5,Conservative,Conservative
+649,Fold5,Labour,Labour
+650,Fold5,Liberal Democrat,Liberal Democrat
+652,Fold5,Liberal Democrat,Liberal Democrat
+653,Fold2,Labour,Labour
+654,Fold4,Labour,Liberal Democrat
+655,Fold2,Labour,Labour
+656,Fold3,Conservative,Conservative
+657,Fold3,Labour,Labour
+659,Fold2,Liberal Democrat,Liberal Democrat
+660,Fold4,Liberal Democrat,Liberal Democrat
+661,Fold5,Liberal Democrat,Conservative
+662,Fold3,Labour,Labour
+664,Fold3,Liberal Democrat,Liberal Democrat
+665,Fold2,Liberal Democrat,Labour
+666,Fold1,Conservative,Conservative
+667,Fold4,Labour,Labour
+668,Fold2,Conservative,Conservative
+669,Fold4,Liberal Democrat,Conservative
+670,Fold4,Labour,Labour
+671,Fold1,Labour,Conservative
+672,Fold3,Conservative,Labour
+673,Fold3,Labour,Labour
+674,Fold3,Liberal Democrat,Liberal Democrat
+677,Fold2,Labour,Conservative
+678,Fold4,Conservative,Conservative
+679,Fold3,Liberal Democrat,Liberal Democrat
+680,Fold1,Liberal Democrat,Conservative
+682,Fold1,Liberal Democrat,Liberal Democrat
+683,Fold5,Conservative,Conservative
+684,Fold2,Labour,Labour
+686,Fold5,Labour,Conservative
+687,Fold4,Conservative,Liberal Democrat
+689,Fold1,Liberal Democrat,Conservative
+690,Fold3,Conservative,Labour
+691,Fold3,Conservative,Conservative
+692,Fold2,Labour,Labour
+693,Fold3,Liberal Democrat,Conservative
+694,Fold4,Conservative,Conservative
+695,Fold5,Liberal Democrat,Conservative
+696,Fold5,Liberal Democrat,Labour
+697,Fold5,Liberal Democrat,Conservative
+698,Fold1,Liberal Democrat,Liberal Democrat
+699,Fold1,Liberal Democrat,Labour
+701,Fold2,Conservative,Conservative
+702,Fold1,Liberal Democrat,Conservative
+703,Fold4,Labour,Labour
+704,Fold5,Conservative,Liberal Democrat
+705,Fold5,Conservative,Conservative
+706,Fold3,Labour,Labour
+707,Fold3,Liberal Democrat,Liberal Democrat
+708,Fold1,Labour,Liberal Democrat
+709,Fold3,Conservative,Conservative
+711,Fold5,Conservative,Conservative
+713,Fold1,Liberal Democrat,Labour
+715,Fold5,Conservative,Conservative
+716,Fold1,Liberal Democrat,Liberal Democrat
+717,Fold1,Conservative,Labour
+718,Fold4,Labour,Conservative
+719,Fold1,Conservative,Conservative
+720,Fold4,Conservative,Conservative
+722,Fold2,Conservative,Conservative
+723,Fold1,Labour,Labour
+724,Fold2,Conservative,Conservative
+725,Fold2,Conservative,Conservative
+726,Fold5,Conservative,Conservative
+727,Fold5,Labour,Labour
+728,Fold5,Labour,Labour
+729,Fold1,Conservative,Labour
+730,Fold1,Labour,Labour
+732,Fold5,Labour,Labour
+733,Fold5,Conservative,Labour
+734,Fold3,Labour,Conservative
+735,Fold4,Labour,Conservative
+736,Fold1,Liberal Democrat,Liberal Democrat
+737,Fold4,Conservative,Conservative
+738,Fold3,Conservative,Liberal Democrat
+741,Fold5,Conservative,Conservative
+742,Fold1,Liberal Democrat,Labour
+743,Fold5,Labour,Conservative
+744,Fold3,Labour,Labour
+745,Fold5,Labour,Labour
+746,Fold3,Liberal Democrat,Liberal Democrat
+747,Fold4,Labour,Labour
+748,Fold5,Liberal Democrat,Liberal Democrat
+749,Fold4,Conservative,Liberal Democrat
+750,Fold5,Liberal Democrat,Labour
+751,Fold4,Liberal Democrat,Liberal Democrat
+752,Fold2,Labour,Liberal Democrat
+753,Fold2,Liberal Democrat,Liberal Democrat
+754,Fold3,Conservative,Liberal Democrat
+755,Fold2,Labour,Liberal Democrat
+756,Fold4,Labour,Conservative
+757,Fold5,Liberal Democrat,Labour
+758,Fold4,Conservative,Conservative
+761,Fold1,Labour,Conservative
+762,Fold3,Liberal Democrat,Liberal Democrat
+763,Fold3,Liberal Democrat,Liberal Democrat
+764,Fold3,Conservative,Liberal Democrat
+765,Fold3,Conservative,Conservative
+766,Fold5,Labour,Labour
+767,Fold1,Conservative,Liberal Democrat
+768,Fold3,Conservative,Liberal Democrat
+769,Fold2,Liberal Democrat,Liberal Democrat
+770,Fold3,Labour,Liberal Democrat
+771,Fold2,Conservative,Liberal Democrat
+772,Fold3,Liberal Democrat,Liberal Democrat
+773,Fold3,Conservative,Conservative
+775,Fold5,Liberal Democrat,Liberal Democrat
+776,Fold2,Labour,Labour
+778,Fold3,Liberal Democrat,Liberal Democrat
+779,Fold3,Liberal Democrat,Liberal Democrat
+781,Fold4,Conservative,Conservative
+783,Fold1,Liberal Democrat,Liberal Democrat
+784,Fold5,Liberal Democrat,Liberal Democrat
+785,Fold4,Conservative,Labour
+787,Fold4,Labour,Labour
+788,Fold1,Labour,Labour
+789,Fold1,Conservative,Conservative
+790,Fold3,Conservative,Liberal Democrat
+791,Fold2,Conservative,Conservative
+792,Fold2,Liberal Democrat,Liberal Democrat
+793,Fold2,Conservative,Conservative
+794,Fold2,Liberal Democrat,Liberal Democrat
+797,Fold3,Conservative,Conservative
+798,Fold2,Conservative,Conservative
+800,Fold1,Labour,Labour
+801,Fold2,Liberal Democrat,Liberal Democrat
+802,Fold2,Conservative,Conservative
+803,Fold5,Liberal Democrat,Liberal Democrat
+804,Fold4,Conservative,Liberal Democrat
+806,Fold4,Liberal Democrat,Liberal Democrat
+808,Fold5,Labour,Labour
+809,Fold5,Labour,Labour
+810,Fold5,Labour,Labour
+811,Fold3,Labour,Conservative
+812,Fold1,Conservative,Conservative
+813,Fold1,Conservative,Liberal Democrat
+814,Fold4,Conservative,Conservative
+815,Fold3,Liberal Democrat,Liberal Democrat
+816,Fold3,Conservative,Conservative
+817,Fold5,Conservative,Labour
+818,Fold3,Conservative,Labour
+820,Fold3,Labour,Labour
+821,Fold5,Conservative,Labour
+822,Fold3,Liberal Democrat,Labour
+825,Fold2,Labour,Labour
+826,Fold5,Conservative,Conservative
+827,Fold2,Liberal Democrat,Conservative
+828,Fold2,Conservative,Conservative
+829,Fold2,Labour,Conservative
+832,Fold3,Labour,Liberal Democrat
+834,Fold1,Labour,Labour
+835,Fold3,Liberal Democrat,Liberal Democrat
+836,Fold4,Conservative,Conservative
+837,Fold1,Conservative,Labour
+838,Fold4,Labour,Labour
+839,Fold1,Conservative,Conservative
+840,Fold5,Conservative,Conservative
+842,Fold1,Conservative,Labour
+843,Fold1,Conservative,Conservative
+844,Fold2,Conservative,Conservative
+845,Fold3,Labour,Liberal Democrat
+846,Fold4,Conservative,Conservative
+847,Fold2,Labour,Conservative
+848,Fold2,Labour,Liberal Democrat
+849,Fold3,Labour,Liberal Democrat
+850,Fold5,Conservative,Conservative
+851,Fold5,Conservative,Labour
+854,Fold4,Labour,Labour
+855,Fold5,Conservative,Conservative
+856,Fold2,Labour,Labour
+857,Fold1,Labour,Liberal Democrat
+858,Fold3,Labour,Labour
+859,Fold5,Labour,Labour
+860,Fold1,Conservative,Conservative
+863,Fold3,Conservative,Conservative
+864,Fold1,Labour,Labour
+865,Fold2,Labour,Labour
+866,Fold3,Conservative,Labour
+867,Fold3,Liberal Democrat,Liberal Democrat
+868,Fold4,Labour,Labour
+869,Fold3,Conservative,Conservative
+870,Fold4,Conservative,Conservative
+871,Fold3,Liberal Democrat,Liberal Democrat
+872,Fold5,Labour,Labour
+873,Fold3,Labour,Labour
+874,Fold3,Liberal Democrat,Liberal Democrat
+877,Fold4,Liberal Democrat,Liberal Democrat
+878,Fold2,Conservative,Labour
+879,Fold2,Conservative,Liberal Democrat
+880,Fold3,Conservative,Labour
+882,Fold4,Liberal Democrat,Liberal Democrat
+884,Fold3,Liberal Democrat,Liberal Democrat
+885,Fold3,Labour,Liberal Democrat
+886,Fold4,Labour,Liberal Democrat
+887,Fold4,Labour,Conservative
+888,Fold2,Labour,Labour
+889,Fold5,Labour,Liberal Democrat
+890,Fold4,Labour,Labour
+891,Fold1,Labour,Labour
+892,Fold5,Labour,Labour
+895,Fold4,Labour,Labour
+896,Fold4,Liberal Democrat,Liberal Democrat
+897,Fold2,Labour,Labour
+898,Fold3,Liberal Democrat,Labour
+899,Fold5,Labour,Labour
+900,Fold3,Conservative,Conservative
+901,Fold3,Conservative,Conservative
+902,Fold1,Labour,Labour
+903,Fold2,Liberal Democrat,Labour
+904,Fold2,Liberal Democrat,Liberal Democrat
+905,Fold3,Liberal Democrat,Liberal Democrat
+906,Fold5,Conservative,Conservative
+907,Fold3,Labour,Labour
+908,Fold2,Liberal Democrat,Labour
+909,Fold4,Conservative,Conservative
+911,Fold5,Conservative,Conservative
+912,Fold1,Liberal Democrat,Conservative
+913,Fold1,Conservative,Conservative
+918,Fold1,Liberal Democrat,Labour
+920,Fold2,Conservative,Conservative
+921,Fold5,Conservative,Labour
+923,Fold4,Liberal Democrat,Liberal Democrat
+924,Fold4,Conservative,Labour
+925,Fold1,Labour,Labour
+927,Fold4,Labour,Conservative
+931,Fold5,Labour,Labour
+932,Fold3,Conservative,Liberal Democrat
+933,Fold4,Liberal Democrat,Conservative
+934,Fold5,Labour,Conservative
+936,Fold5,Liberal Democrat,Conservative
+937,Fold1,Labour,Labour
+938,Fold2,Conservative,Conservative
+939,Fold4,Conservative,Labour
+940,Fold2,Conservative,Conservative
+942,Fold1,Liberal Democrat,Liberal Democrat
+943,Fold2,Liberal Democrat,Labour
+944,Fold2,Conservative,Labour
+947,Fold4,Labour,Labour
+948,Fold1,Conservative,Liberal Democrat
+949,Fold3,Conservative,Conservative
+952,Fold1,Liberal Democrat,Liberal Democrat
+953,Fold5,Labour,Labour
+954,Fold3,Labour,Labour
+956,Fold1,Conservative,Conservative
+957,Fold4,Conservative,Conservative
+958,Fold3,Liberal Democrat,Labour
+959,Fold1,Conservative,Liberal Democrat
+960,Fold2,Conservative,Liberal Democrat
+961,Fold5,Conservative,Conservative
+964,Fold4,Conservative,Conservative
+965,Fold5,Conservative,Conservative
+967,Fold1,Conservative,Conservative
+968,Fold3,Conservative,Conservative
+969,Fold2,Labour,Labour
+970,Fold5,Labour,Liberal Democrat
+971,Fold4,Labour,Labour
+972,Fold5,Conservative,Conservative
+974,Fold3,Liberal Democrat,Liberal Democrat
+975,Fold4,Labour,Liberal Democrat
+977,Fold4,Liberal Democrat,Liberal Democrat
+979,Fold4,Liberal Democrat,Liberal Democrat
+981,Fold4,Liberal Democrat,Conservative
+982,Fold4,Conservative,Conservative
+983,Fold1,Conservative,Conservative
+984,Fold1,Liberal Democrat,Liberal Democrat
+985,Fold4,Liberal Democrat,Labour
+986,Fold1,Conservative,Labour
+987,Fold3,Labour,Liberal Democrat
+988,Fold3,Liberal Democrat,Liberal Democrat
+989,Fold1,Labour,Labour
+990,Fold3,Labour,Labour
+991,Fold3,Liberal Democrat,Liberal Democrat
+992,Fold2,Conservative,Conservative
+993,Fold2,Labour,Conservative
+994,Fold2,Conservative,Conservative
+996,Fold1,Labour,Liberal Democrat
+997,Fold4,Labour,Labour
+998,Fold1,Labour,Labour
+1001,Fold2,Conservative,Labour
+1002,Fold3,Liberal Democrat,Labour
+1003,Fold2,Conservative,Conservative
+1004,Fold5,Conservative,Labour
+1005,Fold5,Liberal Democrat,Liberal Democrat
+1007,Fold5,Labour,Conservative
+1008,Fold5,Conservative,Conservative
+1010,Fold4,Liberal Democrat,Liberal Democrat
+1011,Fold2,Conservative,Conservative
+1012,Fold5,Labour,Liberal Democrat
+1013,Fold5,Labour,Labour
+1014,Fold2,Liberal Democrat,Liberal Democrat
+1015,Fold2,Liberal Democrat,Liberal Democrat
+1016,Fold4,Labour,Labour
+1017,Fold2,Liberal Democrat,Labour
+1018,Fold3,Labour,Liberal Democrat
+1019,Fold4,Conservative,Liberal Democrat
+1020,Fold1,Conservative,Conservative
+1022,Fold1,Liberal Democrat,Labour
+1023,Fold4,Conservative,Liberal Democrat
+1024,Fold2,Liberal Democrat,Liberal Democrat
+1025,Fold3,Liberal Democrat,Conservative
+1026,Fold5,Liberal Democrat,Liberal Democrat
+1027,Fold4,Labour,Labour
+1030,Fold4,Labour,Liberal Democrat
+1032,Fold2,Liberal Democrat,Liberal Democrat
+1033,Fold5,Conservative,Labour
+1035,Fold1,Liberal Democrat,Conservative
+1036,Fold2,Conservative,Conservative
+1037,Fold5,Conservative,Labour
+1038,Fold4,Labour,Liberal Democrat
+1039,Fold5,Labour,Conservative
+1040,Fold3,Conservative,Labour
+1041,Fold5,Labour,Liberal Democrat
+1042,Fold4,Labour,Labour
+1043,Fold2,Liberal Democrat,Liberal Democrat
+1044,Fold4,Conservative,Conservative
+1045,Fold5,Labour,Labour
+1047,Fold1,Conservative,Conservative
+1048,Fold2,Labour,Conservative
+1049,Fold5,Liberal Democrat,Liberal Democrat
+1050,Fold2,Liberal Democrat,Labour
+1051,Fold5,Labour,Conservative
+1052,Fold3,Liberal Democrat,Liberal Democrat
+1053,Fold5,Conservative,Conservative
+1055,Fold3,Labour,Labour
+1056,Fold2,Liberal Democrat,Liberal Democrat
+1057,Fold5,Labour,Labour
+1058,Fold2,Conservative,Conservative
+1060,Fold3,Labour,Labour
+1061,Fold3,Labour,Labour
+1063,Fold2,Liberal Democrat,Labour
+1064,Fold1,Labour,Labour
+1065,Fold3,Labour,Conservative
+1066,Fold1,Labour,Labour
+1067,Fold5,Conservative,Conservative
+1068,Fold1,Conservative,Conservative
+1070,Fold2,Conservative,Conservative
+1071,Fold5,Conservative,Labour
+1072,Fold1,Conservative,Conservative
+1073,Fold4,Labour,Labour
+1074,Fold3,Labour,Liberal Democrat
+1075,Fold4,Labour,Labour
+1076,Fold3,Liberal Democrat,Liberal Democrat
+1077,Fold2,Liberal Democrat,Liberal Democrat
+1078,Fold1,Liberal Democrat,Conservative
+1079,Fold4,Liberal Democrat,Labour
+1080,Fold4,Conservative,Liberal Democrat
+1081,Fold3,Liberal Democrat,Liberal Democrat
+1084,Fold1,Labour,Conservative
+1086,Fold1,Conservative,Labour
+1088,Fold4,Labour,Labour
+1091,Fold1,Labour,Labour
+1092,Fold3,Liberal Democrat,Labour
+1093,Fold5,Conservative,Conservative
+1094,Fold1,Labour,Labour
+1095,Fold1,Liberal Democrat,Labour
+1096,Fold1,Liberal Democrat,Labour
+1097,Fold1,Conservative,Liberal Democrat
+1098,Fold2,Conservative,Liberal Democrat
+1099,Fold5,Liberal Democrat,Conservative
+1100,Fold2,Conservative,Labour
+1102,Fold2,Conservative,Conservative
+1103,Fold1,Labour,Labour
+1104,Fold1,Liberal Democrat,Liberal Democrat
+1105,Fold2,Conservative,Conservative
+1106,Fold3,Conservative,Conservative
+1107,Fold1,Liberal Democrat,Liberal Democrat
+1108,Fold5,Conservative,Conservative
+1109,Fold2,Labour,Labour
+1110,Fold5,Labour,Conservative
+1111,Fold2,Conservative,Liberal Democrat
+1112,Fold5,Liberal Democrat,Liberal Democrat
+1113,Fold3,Liberal Democrat,Conservative
+1114,Fold1,Labour,Labour
+1116,Fold1,Conservative,Liberal Democrat
+1117,Fold1,Labour,Labour
+1118,Fold2,Liberal Democrat,Liberal Democrat
+1119,Fold1,Conservative,Conservative
+1120,Fold1,Conservative,Conservative
+1122,Fold4,Liberal Democrat,Liberal Democrat
+1123,Fold5,Liberal Democrat,Liberal Democrat
+1124,Fold1,Labour,Liberal Democrat
+1125,Fold2,Labour,Labour
+1126,Fold1,Labour,Labour
+1127,Fold3,Liberal Democrat,Liberal Democrat
+1128,Fold5,Liberal Democrat,Liberal Democrat
+1129,Fold5,Conservative,Liberal Democrat
+1130,Fold1,Conservative,Conservative
+1131,Fold4,Conservative,Conservative
+1132,Fold4,Conservative,Conservative
+1133,Fold2,Labour,Labour
+1134,Fold1,Liberal Democrat,Conservative
+1135,Fold3,Conservative,Labour
+1136,Fold4,Liberal Democrat,Labour
+1137,Fold5,Conservative,Conservative
+1138,Fold3,Conservative,Conservative
+1139,Fold2,Liberal Democrat,Labour
+1140,Fold3,Labour,Labour
+1141,Fold3,Liberal Democrat,Labour
+1142,Fold1,Liberal Democrat,Liberal Democrat
+1143,Fold1,Liberal Democrat,Liberal Democrat
+1146,Fold5,Labour,Labour
+1147,Fold5,Liberal Democrat,Liberal Democrat
+1149,Fold4,Labour,Conservative
+1151,Fold2,Labour,Labour
+1152,Fold5,Labour,Conservative
+1153,Fold4,Conservative,Conservative
+1154,Fold1,Liberal Democrat,Liberal Democrat
+1155,Fold1,Labour,Labour
+1156,Fold4,Labour,Conservative
+1158,Fold4,Liberal Democrat,Liberal Democrat
+1159,Fold5,Labour,Liberal Democrat
+1160,Fold3,Liberal Democrat,Labour
+1161,Fold4,Conservative,Liberal Democrat
+1163,Fold4,Conservative,Labour
+1164,Fold2,Liberal Democrat,Liberal Democrat
+1165,Fold4,Liberal Democrat,Conservative
+1166,Fold2,Conservative,Liberal Democrat
+1169,Fold4,Labour,Labour
+1170,Fold3,Conservative,Conservative
+1171,Fold4,Liberal Democrat,Liberal Democrat
+1172,Fold4,Labour,Labour
+1173,Fold4,Conservative,Conservative
+1175,Fold5,Liberal Democrat,Liberal Democrat
+1176,Fold1,Liberal Democrat,Labour
+1177,Fold1,Liberal Democrat,Labour
+1179,Fold4,Liberal Democrat,Liberal Democrat
+1180,Fold5,Labour,Labour
+1183,Fold1,Labour,Conservative
+1184,Fold5,Liberal Democrat,Liberal Democrat
+1185,Fold5,Liberal Democrat,Labour
+1186,Fold3,Conservative,Conservative
+1189,Fold5,Conservative,Liberal Democrat
+1190,Fold3,Conservative,Labour
+1191,Fold5,Conservative,Conservative
+1192,Fold4,Conservative,Liberal Democrat
+1193,Fold5,Liberal Democrat,Labour
+1194,Fold5,Labour,Conservative
+1195,Fold4,Labour,Liberal Democrat
+1196,Fold2,Labour,Labour
+1197,Fold4,Conservative,Labour
+1198,Fold4,Liberal Democrat,Liberal Democrat
+1199,Fold3,Conservative,Conservative
+1200,Fold4,Conservative,Liberal Democrat
+1201,Fold3,Labour,Labour
+1202,Fold1,Labour,Labour
+1203,Fold2,Labour,Labour
+1204,Fold4,Liberal Democrat,Labour
+1206,Fold1,Labour,Labour
+1207,Fold5,Labour,Conservative
+1209,Fold3,Conservative,Conservative
+1210,Fold1,Conservative,Conservative
+1211,Fold5,Conservative,Conservative
+1213,Fold4,Labour,Labour
+1214,Fold1,Conservative,Conservative
+1215,Fold4,Conservative,Conservative
+1216,Fold1,Conservative,Conservative
+1217,Fold3,Liberal Democrat,Labour
+1218,Fold4,Labour,Labour
+1219,Fold1,Labour,Labour
+1221,Fold3,Conservative,Conservative
+1222,Fold3,Liberal Democrat,Conservative
+1223,Fold5,Labour,Conservative
+1224,Fold5,Liberal Democrat,Conservative
+1226,Fold3,Conservative,Conservative
+1227,Fold1,Labour,Liberal Democrat
+1228,Fold4,Labour,Conservative
+1231,Fold3,Conservative,Conservative
+1232,Fold5,Labour,Labour
+1234,Fold3,Conservative,Conservative
+1237,Fold1,Conservative,Labour
+1238,Fold2,Conservative,Conservative
+1239,Fold1,Liberal Democrat,Labour
+1240,Fold3,Conservative,Conservative
+1241,Fold5,Liberal Democrat,Liberal Democrat
+1242,Fold4,Labour,Labour
+1243,Fold5,Labour,Liberal Democrat
+1244,Fold2,Liberal Democrat,Labour
+1245,Fold1,Labour,Labour
+1246,Fold5,Liberal Democrat,Conservative
+1247,Fold1,Conservative,Liberal Democrat
+1248,Fold4,Liberal Democrat,Liberal Democrat
+1251,Fold3,Liberal Democrat,Liberal Democrat
+1253,Fold3,Liberal Democrat,Labour
+1254,Fold5,Conservative,Labour
+1255,Fold3,Liberal Democrat,Liberal Democrat
+1256,Fold1,Conservative,Conservative
+1257,Fold2,Liberal Democrat,Liberal Democrat
+1258,Fold3,Conservative,Conservative
+1259,Fold1,Conservative,Conservative
+1260,Fold1,Liberal Democrat,Liberal Democrat
+1261,Fold3,Conservative,Conservative
+1263,Fold4,Conservative,Conservative
+1264,Fold2,Liberal Democrat,Labour
+1265,Fold3,Labour,Labour
+1266,Fold5,Labour,Conservative
+1268,Fold3,Liberal Democrat,Liberal Democrat
+1269,Fold5,Liberal Democrat,Labour
+1270,Fold1,Liberal Democrat,Labour
+1271,Fold4,Liberal Democrat,Conservative
+1272,Fold2,Labour,Labour
+1273,Fold1,Conservative,Conservative
+1274,Fold1,Conservative,Liberal Democrat
+1276,Fold1,Liberal Democrat,Liberal Democrat
+1277,Fold1,Labour,Labour
+1278,Fold1,Liberal Democrat,Liberal Democrat
+1279,Fold3,Labour,Labour
+1280,Fold2,Labour,Labour
+1281,Fold5,Labour,Labour
+1282,Fold4,Conservative,Conservative
+1284,Fold5,Conservative,Conservative
+1287,Fold3,Labour,Labour
+1288,Fold1,Labour,Conservative
+1289,Fold2,Labour,Labour
+1291,Fold5,Liberal Democrat,Liberal Democrat
+1292,Fold5,Conservative,Conservative
+1294,Fold1,Liberal Democrat,Liberal Democrat
+1296,Fold4,Labour,Labour
+1297,Fold4,Conservative,Conservative
+1298,Fold4,Liberal Democrat,Conservative
+1299,Fold3,Liberal Democrat,Liberal Democrat
+1300,Fold3,Liberal Democrat,Labour
+1301,Fold2,Liberal Democrat,Liberal Democrat
+1303,Fold2,Labour,Liberal Democrat
+1305,Fold5,Conservative,Conservative
+1306,Fold3,Liberal Democrat,Liberal Democrat
+1307,Fold3,Liberal Democrat,Labour
+1308,Fold1,Conservative,Liberal Democrat
+1309,Fold5,Labour,Labour
+1310,Fold1,Conservative,Conservative
+1311,Fold3,Conservative,Conservative
+1312,Fold1,Liberal Democrat,Conservative
+1314,Fold5,Labour,Liberal Democrat
+1315,Fold4,Liberal Democrat,Liberal Democrat
+1316,Fold1,Conservative,Labour
+1320,Fold4,Conservative,Conservative
+1321,Fold1,Labour,Labour
+1322,Fold5,Liberal Democrat,Conservative
+1323,Fold3,Labour,Labour
+1324,Fold2,Liberal Democrat,Labour
+1325,Fold3,Conservative,Conservative
+1326,Fold2,Liberal Democrat,Liberal Democrat
+1328,Fold3,Conservative,Conservative
+1329,Fold5,Liberal Democrat,Labour
+1330,Fold1,Conservative,Labour
+1331,Fold1,Conservative,Labour
+1332,Fold1,Conservative,Liberal Democrat
+1333,Fold1,Liberal Democrat,Labour
+1335,Fold4,Conservative,Conservative
+1336,Fold1,Liberal Democrat,Liberal Democrat
+1337,Fold4,Conservative,Conservative
+1338,Fold2,Labour,Liberal Democrat
+1339,Fold4,Liberal Democrat,Conservative
+1341,Fold1,Labour,Labour
+1342,Fold1,Conservative,Liberal Democrat
+1343,Fold1,Conservative,Conservative
+1344,Fold3,Labour,Labour
+1345,Fold5,Labour,Labour
+1346,Fold1,Labour,Conservative
+1349,Fold5,Labour,Labour
+1350,Fold2,Conservative,Conservative
+1351,Fold2,Labour,Labour
+1352,Fold5,Conservative,Conservative
+1353,Fold3,Labour,Labour
+1354,Fold1,Liberal Democrat,Liberal Democrat
+1355,Fold3,Labour,Conservative
+1357,Fold4,Conservative,Conservative
+1358,Fold5,Labour,Labour
+1359,Fold2,Liberal Democrat,Liberal Democrat
+1360,Fold4,Labour,Labour
+1362,Fold2,Liberal Democrat,Labour
+1363,Fold2,Labour,Labour
+1365,Fold5,Conservative,Labour
+1366,Fold1,Labour,Liberal Democrat
+1367,Fold4,Conservative,Conservative
+1368,Fold2,Labour,Labour
+1369,Fold4,Labour,Labour
+1370,Fold2,Conservative,Conservative
+1371,Fold5,Liberal Democrat,Liberal Democrat
+1372,Fold4,Liberal Democrat,Conservative
+1373,Fold4,Conservative,Conservative
+1374,Fold3,Labour,Labour
+1376,Fold3,Labour,Labour
+1379,Fold2,Conservative,Conservative
+1380,Fold2,Liberal Democrat,Conservative
+1381,Fold4,Liberal Democrat,Liberal Democrat
+1382,Fold2,Labour,Labour
+1383,Fold2,Conservative,Conservative
+1387,Fold1,Liberal Democrat,Conservative
+1388,Fold1,Liberal Democrat,Liberal Democrat
+1389,Fold5,Conservative,Conservative
+1390,Fold2,Conservative,Conservative
+1391,Fold3,Liberal Democrat,Liberal Democrat
+1392,Fold5,Conservative,Liberal Democrat
+1393,Fold2,Labour,Liberal Democrat
+1395,Fold3,Labour,Labour
+1396,Fold2,Conservative,Conservative
+1397,Fold3,Conservative,Labour
+1399,Fold2,Liberal Democrat,Liberal Democrat
+1400,Fold1,Labour,Labour
+1401,Fold3,Liberal Democrat,Labour
+1402,Fold4,Liberal Democrat,Labour
+1403,Fold1,Labour,Liberal Democrat
+1404,Fold5,Labour,Labour
+1405,Fold4,Labour,Labour
+1406,Fold4,Conservative,Conservative
+1407,Fold1,Conservative,Liberal Democrat
+1408,Fold1,Labour,Conservative
+1409,Fold1,Conservative,Labour
+1410,Fold5,Liberal Democrat,Labour
+1411,Fold5,Liberal Democrat,Liberal Democrat
+1412,Fold5,Labour,Labour
+1413,Fold2,Liberal Democrat,Conservative
+1414,Fold3,Labour,Labour
+1415,Fold3,Liberal Democrat,Labour
+1416,Fold1,Liberal Democrat,Liberal Democrat
+1419,Fold1,Labour,Conservative
+1420,Fold5,Conservative,Conservative
+1421,Fold1,Labour,Labour
+1423,Fold2,Conservative,Conservative
+1425,Fold5,Labour,Liberal Democrat
+1426,Fold3,Labour,Conservative
+1427,Fold4,Labour,Liberal Democrat
+1428,Fold4,Liberal Democrat,Liberal Democrat
+1429,Fold4,Conservative,Conservative
+1430,Fold3,Liberal Democrat,Liberal Democrat
+1431,Fold1,Conservative,Conservative
+1432,Fold1,Liberal Democrat,Conservative
+1433,Fold1,Conservative,Conservative
+1434,Fold5,Liberal Democrat,Liberal Democrat
+1435,Fold2,Labour,Liberal Democrat
+1436,Fold1,Labour,Liberal Democrat
+1437,Fold1,Conservative,Labour
+1438,Fold5,Labour,Liberal Democrat
+1439,Fold3,Labour,Liberal Democrat
+1440,Fold1,Liberal Democrat,Liberal Democrat
+1441,Fold3,Liberal Democrat,Labour
+1442,Fold4,Labour,Labour
+1443,Fold2,Liberal Democrat,Liberal Democrat
+1445,Fold4,Labour,Labour
+1446,Fold1,Conservative,Conservative
+1448,Fold1,Conservative,Liberal Democrat
+1449,Fold2,Liberal Democrat,Liberal Democrat
+1450,Fold5,Conservative,Conservative
+1452,Fold3,Conservative,Conservative
+1453,Fold3,Conservative,Conservative
+1454,Fold3,Labour,Labour
+1455,Fold1,Conservative,Conservative
+1456,Fold3,Conservative,Conservative
+1457,Fold3,Liberal Democrat,Labour
+1458,Fold4,Labour,Labour
+1459,Fold5,Liberal Democrat,Labour
+1460,Fold5,Labour,Labour
+1461,Fold2,Conservative,Conservative
+1462,Fold3,Liberal Democrat,Conservative
+1463,Fold4,Conservative,Conservative
+1464,Fold4,Labour,Labour
+1465,Fold2,Liberal Democrat,Conservative
+1466,Fold4,Labour,Labour
+1467,Fold1,Labour,Labour
+1468,Fold5,Labour,Labour
+1469,Fold1,Liberal Democrat,Liberal Democrat
+1470,Fold3,Labour,Labour
+1471,Fold2,Liberal Democrat,Liberal Democrat
+1472,Fold2,Conservative,Conservative
+1473,Fold1,Conservative,Conservative
+1475,Fold1,Conservative,Conservative
+1476,Fold5,Labour,Liberal Democrat
+1477,Fold1,Labour,Liberal Democrat
+1478,Fold1,Liberal Democrat,Liberal Democrat
+1479,Fold2,Conservative,Conservative
+1481,Fold2,Liberal Democrat,Labour
+1482,Fold2,Labour,Conservative
+1483,Fold2,Labour,Labour
+1484,Fold4,Conservative,Conservative
+1485,Fold2,Labour,Conservative
+1486,Fold4,Labour,Labour
+1487,Fold1,Liberal Democrat,Labour
+1488,Fold3,Conservative,Conservative
+1489,Fold1,Conservative,Conservative
+1490,Fold5,Labour,Labour
+1491,Fold3,Liberal Democrat,Liberal Democrat
+1492,Fold5,Liberal Democrat,Liberal Democrat
+1493,Fold4,Conservative,Conservative
+1494,Fold5,Labour,Labour
+1496,Fold2,Conservative,Conservative
+1497,Fold4,Conservative,Conservative
+1499,Fold4,Labour,Labour
+1500,Fold3,Labour,Labour
+1501,Fold4,Conservative,Liberal Democrat
+1502,Fold5,Liberal Democrat,Liberal Democrat
+1503,Fold4,Liberal Democrat,Liberal Democrat
+1504,Fold5,Liberal Democrat,Liberal Democrat
+1505,Fold1,Labour,Labour
+1507,Fold4,Labour,Liberal Democrat
+1509,Fold1,Conservative,Liberal Democrat
+1510,Fold1,Liberal Democrat,Labour
+1511,Fold1,Conservative,Conservative
+1512,Fold5,Conservative,Conservative
+1513,Fold5,Conservative,Conservative
+1514,Fold4,Labour,Liberal Democrat
+1515,Fold3,Liberal Democrat,Labour
+1516,Fold1,Conservative,Conservative
+1517,Fold5,Liberal Democrat,Labour
+1518,Fold3,Conservative,Conservative
+1521,Fold1,Liberal Democrat,Liberal Democrat
+1522,Fold3,Liberal Democrat,Liberal Democrat
+1523,Fold3,Conservative,Conservative
+1525,Fold1,Labour,Conservative
+1526,Fold3,Liberal Democrat,Liberal Democrat
+1527,Fold4,Conservative,Labour
+1528,Fold2,Labour,Labour
+1529,Fold1,Liberal Democrat,Liberal Democrat
+1530,Fold4,Conservative,Conservative
+1531,Fold2,Conservative,Conservative
+1532,Fold5,Labour,Labour
+1533,Fold4,Conservative,Conservative
+1534,Fold3,Conservative,Conservative
+1535,Fold4,Liberal Democrat,Liberal Democrat
+1536,Fold5,Liberal Democrat,Liberal Democrat
+1537,Fold4,Conservative,Conservative
+1538,Fold1,Liberal Democrat,Liberal Democrat
+1539,Fold4,Liberal Democrat,Liberal Democrat
+1540,Fold2,Liberal Democrat,Liberal Democrat
+1541,Fold3,Conservative,Conservative
+1542,Fold3,Liberal Democrat,Liberal Democrat
+1543,Fold1,Conservative,Conservative
+1544,Fold4,Conservative,Conservative
+1545,Fold1,Conservative,Liberal Democrat
+1546,Fold5,Liberal Democrat,Liberal Democrat
+1547,Fold4,Conservative,Conservative
+1548,Fold5,Conservative,Conservative
+1549,Fold1,Liberal Democrat,Conservative
+1550,Fold3,Liberal Democrat,Labour
+1552,Fold4,Liberal Democrat,Conservative
+1553,Fold2,Labour,Conservative
+1555,Fold2,Liberal Democrat,Liberal Democrat
+1557,Fold2,Conservative,Labour
+1559,Fold2,Labour,Labour
+1560,Fold4,Liberal Democrat,Labour
+1561,Fold5,Labour,Conservative
+1562,Fold3,Liberal Democrat,Liberal Democrat
+1563,Fold4,Conservative,Labour
+1564,Fold1,Conservative,Conservative
+1566,Fold2,Labour,Labour
+1568,Fold4,Liberal Democrat,Labour
+1569,Fold5,Labour,Conservative
+1570,Fold1,Conservative,Labour
+1571,Fold4,Labour,Liberal Democrat
+1572,Fold2,Liberal Democrat,Liberal Democrat
+1573,Fold2,Liberal Democrat,Liberal Democrat
+1574,Fold4,Conservative,Conservative
+1575,Fold4,Labour,Conservative
+1576,Fold2,Labour,Conservative
+1577,Fold1,Conservative,Labour
+1578,Fold1,Liberal Democrat,Labour
+1579,Fold4,Conservative,Conservative
+1583,Fold4,Liberal Democrat,Liberal Democrat
+1585,Fold2,Labour,Labour
+1587,Fold1,Labour,Liberal Democrat
+1588,Fold4,Labour,Labour
+1589,Fold5,Liberal Democrat,Liberal Democrat
+1590,Fold5,Liberal Democrat,Liberal Democrat
+1591,Fold2,Labour,Labour
+1592,Fold5,Labour,Conservative
+1593,Fold2,Labour,Liberal Democrat
+1594,Fold3,Conservative,Conservative
+1595,Fold4,Labour,Labour
+1596,Fold5,Liberal Democrat,Liberal Democrat
+1597,Fold4,Labour,Labour
+1598,Fold2,Conservative,Conservative
+1600,Fold3,Liberal Democrat,Liberal Democrat
+1601,Fold2,Liberal Democrat,Conservative
+1602,Fold2,Conservative,Conservative
+1603,Fold5,Conservative,Conservative
+1604,Fold5,Labour,Labour
+1605,Fold5,Conservative,Conservative
+1606,Fold2,Conservative,Liberal Democrat
+1608,Fold5,Labour,Labour
+1609,Fold5,Liberal Democrat,Liberal Democrat
+1610,Fold2,Liberal Democrat,Liberal Democrat
+1612,Fold4,Labour,Labour
+1613,Fold4,Liberal Democrat,Conservative
+1614,Fold5,Conservative,Conservative
+1615,Fold2,Labour,Conservative
+1616,Fold4,Conservative,Conservative
+1617,Fold5,Conservative,Conservative
+1618,Fold5,Liberal Democrat,Liberal Democrat
+1619,Fold4,Liberal Democrat,Liberal Democrat
+1620,Fold3,Labour,Conservative
+1622,Fold2,Conservative,Conservative
+1623,Fold3,Labour,Labour
+1624,Fold5,Conservative,Labour
+1626,Fold5,Liberal Democrat,Liberal Democrat
+1627,Fold4,Labour,Labour
+1628,Fold1,Labour,Conservative
+1630,Fold5,Labour,Labour
+1631,Fold3,Conservative,Conservative
+1632,Fold2,Conservative,Conservative
+1633,Fold4,Labour,Liberal Democrat
+1634,Fold2,Conservative,Labour
+1635,Fold1,Labour,Labour
+1637,Fold2,Labour,Labour
+1638,Fold3,Conservative,Conservative
+1639,Fold3,Conservative,Conservative
+1640,Fold1,Labour,Labour
+1641,Fold2,Conservative,Liberal Democrat
+1643,Fold3,Labour,Labour
+1644,Fold1,Liberal Democrat,Liberal Democrat
+1645,Fold1,Conservative,Conservative
+1646,Fold4,Labour,Liberal Democrat
+1647,Fold2,Liberal Democrat,Labour
+1649,Fold2,Labour,Liberal Democrat
+1650,Fold3,Labour,Labour
+1651,Fold4,Conservative,Liberal Democrat
+1652,Fold4,Liberal Democrat,Labour
+1653,Fold1,Labour,Liberal Democrat
+1654,Fold5,Conservative,Labour
+1655,Fold2,Conservative,Conservative
+1656,Fold1,Liberal Democrat,Liberal Democrat
+1657,Fold1,Conservative,Conservative
+1658,Fold2,Liberal Democrat,Labour
+1659,Fold4,Liberal Democrat,Liberal Democrat
+1660,Fold4,Liberal Democrat,Liberal Democrat
+1661,Fold5,Labour,Labour
+1662,Fold2,Labour,Labour
+1664,Fold5,Labour,Labour
+1665,Fold1,Conservative,Conservative
+1666,Fold4,Labour,Labour
+1669,Fold3,Liberal Democrat,Liberal Democrat
+1670,Fold5,Labour,Labour
+1671,Fold3,Labour,Conservative
+1672,Fold5,Liberal Democrat,Liberal Democrat
+1673,Fold1,Labour,Liberal Democrat
+1676,Fold3,Liberal Democrat,Liberal Democrat
+1677,Fold5,Conservative,Conservative
+1678,Fold2,Labour,Labour
+1679,Fold4,Labour,Labour
+1681,Fold3,Labour,Liberal Democrat
+1684,Fold1,Conservative,Conservative
+1685,Fold2,Conservative,Labour
+1686,Fold1,Labour,Conservative
+1689,Fold4,Liberal Democrat,Liberal Democrat
+1690,Fold2,Conservative,Conservative
+1691,Fold1,Liberal Democrat,Liberal Democrat
+1692,Fold4,Conservative,Conservative
+1693,Fold4,Liberal Democrat,Liberal Democrat
+1694,Fold5,Conservative,Conservative
+1695,Fold3,Conservative,Conservative
+1696,Fold5,Labour,Liberal Democrat
+1697,Fold5,Labour,Liberal Democrat
+1698,Fold1,Labour,Conservative
+1701,Fold2,Liberal Democrat,Liberal Democrat
+1702,Fold3,Conservative,Conservative
+1703,Fold4,Liberal Democrat,Conservative
+1704,Fold1,Labour,Labour
+1705,Fold4,Labour,Labour
+1706,Fold2,Conservative,Conservative
+1707,Fold4,Liberal Democrat,Liberal Democrat
+1708,Fold4,Labour,Conservative
+1709,Fold4,Conservative,Labour
+1710,Fold1,Labour,Labour
+1711,Fold4,Labour,Labour
+1712,Fold2,Labour,Labour
+1713,Fold4,Conservative,Conservative
+1714,Fold3,Conservative,Conservative
+1715,Fold3,Liberal Democrat,Liberal Democrat
+1717,Fold2,Labour,Labour
+1718,Fold3,Conservative,Conservative
+1719,Fold4,Labour,Conservative
+1720,Fold3,Liberal Democrat,Labour
+1721,Fold5,Labour,Labour
+1723,Fold2,Labour,Labour
+1724,Fold3,Liberal Democrat,Labour
+1725,Fold2,Conservative,Labour
+1726,Fold3,Labour,Labour
+1727,Fold2,Liberal Democrat,Conservative
+1728,Fold2,Liberal Democrat,Liberal Democrat
+1730,Fold1,Liberal Democrat,Liberal Democrat
+1731,Fold4,Labour,Conservative
+1733,Fold5,Conservative,Conservative
+1734,Fold2,Conservative,Conservative
+1735,Fold5,Labour,Labour
+1736,Fold3,Conservative,Conservative
+1737,Fold3,Conservative,Conservative
+1738,Fold4,Liberal Democrat,Labour
+1739,Fold5,Liberal Democrat,Liberal Democrat
+1740,Fold5,Conservative,Conservative
+1741,Fold3,Labour,Labour
+1744,Fold4,Liberal Democrat,Liberal Democrat
+1746,Fold2,Liberal Democrat,Liberal Democrat
+1747,Fold1,Labour,Labour
+1748,Fold1,Conservative,Conservative
+1749,Fold1,Liberal Democrat,Liberal Democrat
+1752,Fold5,Labour,Liberal Democrat
+1753,Fold1,Labour,Labour
+1754,Fold5,Liberal Democrat,Liberal Democrat
+1755,Fold4,Conservative,Conservative
+1756,Fold2,Conservative,Conservative
+1757,Fold2,Labour,Conservative
+1758,Fold1,Conservative,Conservative
+1759,Fold5,Labour,Labour
+1760,Fold5,Liberal Democrat,Liberal Democrat
+1761,Fold5,Liberal Democrat,Liberal Democrat
+1762,Fold4,Conservative,Conservative
+1764,Fold4,Labour,Labour
+1765,Fold4,Conservative,Conservative
+1766,Fold1,Liberal Democrat,Liberal Democrat
+1767,Fold5,Liberal Democrat,Conservative
+1769,Fold1,Conservative,Conservative
+1770,Fold2,Conservative,Liberal Democrat
+1771,Fold3,Liberal Democrat,Labour
+1772,Fold3,Liberal Democrat,Conservative
+1773,Fold3,Conservative,Conservative
+1774,Fold2,Labour,Labour
+1775,Fold3,Liberal Democrat,Liberal Democrat
+1776,Fold1,Labour,Labour
+1777,Fold1,Labour,Labour
+1778,Fold2,Liberal Democrat,Conservative
+1779,Fold5,Labour,Labour
+1780,Fold3,Conservative,Conservative
+1782,Fold2,Conservative,Conservative
+1783,Fold1,Conservative,Conservative
+1784,Fold4,Liberal Democrat,Labour
+1785,Fold4,Conservative,Conservative
+1786,Fold5,Liberal Democrat,Liberal Democrat
+1787,Fold2,Liberal Democrat,Labour
+1788,Fold3,Conservative,Conservative
+1792,Fold4,Conservative,Conservative
+1793,Fold1,Labour,Liberal Democrat
+1794,Fold1,Conservative,Conservative
+1795,Fold4,Conservative,Conservative
+1796,Fold3,Labour,Labour
+1797,Fold1,Liberal Democrat,Conservative
+1799,Fold1,Labour,Labour
+1800,Fold4,Labour,Labour
+1801,Fold4,Conservative,Conservative
+1802,Fold4,Labour,Conservative
+1804,Fold4,Labour,Labour
+1806,Fold4,Liberal Democrat,Conservative
+1807,Fold3,Conservative,Conservative
+1809,Fold1,Labour,Liberal Democrat
+1810,Fold2,Conservative,Conservative
+1811,Fold4,Liberal Democrat,Liberal Democrat
+1812,Fold2,Liberal Democrat,Liberal Democrat
+1813,Fold4,Liberal Democrat,Liberal Democrat
+1814,Fold2,Labour,Labour
+1815,Fold4,Conservative,Conservative
+1816,Fold5,Liberal Democrat,Labour
+1817,Fold2,Liberal Democrat,Liberal Democrat
+1819,Fold1,Labour,Labour
+1820,Fold1,Conservative,Conservative
+1821,Fold5,Conservative,Labour
+1822,Fold2,Labour,Labour
+1823,Fold4,Labour,Liberal Democrat
+1824,Fold2,Liberal Democrat,Liberal Democrat
+1825,Fold4,Labour,Conservative
+1826,Fold1,Liberal Democrat,Conservative
+1829,Fold1,Liberal Democrat,Conservative
+1830,Fold3,Labour,Labour
+1831,Fold2,Labour,Labour
+1832,Fold4,Liberal Democrat,Liberal Democrat
+1834,Fold2,Liberal Democrat,Conservative
+1835,Fold3,Liberal Democrat,Conservative
+1836,Fold2,Liberal Democrat,Liberal Democrat
+1837,Fold5,Conservative,Conservative
+1840,Fold3,Labour,Labour
+1841,Fold1,Conservative,Conservative
+1842,Fold2,Labour,Labour
+1843,Fold3,Liberal Democrat,Liberal Democrat
+1844,Fold3,Labour,Liberal Democrat
+1845,Fold2,Liberal Democrat,Liberal Democrat
+1846,Fold5,Labour,Labour
+1847,Fold2,Conservative,Conservative
+1849,Fold2,Conservative,Conservative
+1850,Fold1,Liberal Democrat,Liberal Democrat
+1851,Fold4,Liberal Democrat,Liberal Democrat
+1852,Fold1,Conservative,Conservative
+1854,Fold3,Liberal Democrat,Liberal Democrat
+1855,Fold1,Labour,Labour
+1856,Fold4,Liberal Democrat,Liberal Democrat
+1857,Fold3,Conservative,Conservative
+1858,Fold2,Liberal Democrat,Labour
+1860,Fold3,Labour,Labour
+1863,Fold5,Liberal Democrat,Liberal Democrat
+1864,Fold3,Liberal Democrat,Liberal Democrat
+1867,Fold4,Liberal Democrat,Liberal Democrat
+1869,Fold4,Liberal Democrat,Liberal Democrat
+1870,Fold2,Conservative,Labour
+1871,Fold4,Conservative,Conservative
+1873,Fold4,Liberal Democrat,Conservative
+1874,Fold3,Labour,Liberal Democrat
+1877,Fold5,Conservative,Conservative
+1878,Fold1,Conservative,Liberal Democrat
+1879,Fold4,Liberal Democrat,Liberal Democrat
+1881,Fold5,Conservative,Conservative
+1882,Fold4,Labour,Labour
+1883,Fold3,Conservative,Conservative
+1885,Fold1,Liberal Democrat,Labour
+1886,Fold3,Labour,Labour
+1887,Fold4,Liberal Democrat,Liberal Democrat
+1888,Fold5,Liberal Democrat,Conservative
+1889,Fold3,Labour,Conservative
+1890,Fold2,Liberal Democrat,Liberal Democrat
+1891,Fold4,Labour,Liberal Democrat
+1892,Fold1,Liberal Democrat,Conservative
+1893,Fold3,Labour,Labour
+1895,Fold2,Labour,Labour
+1896,Fold2,Labour,Conservative
+1897,Fold1,Labour,Labour
+1898,Fold5,Liberal Democrat,Liberal Democrat
+1900,Fold4,Conservative,Conservative
+1901,Fold5,Labour,Labour
+1902,Fold2,Conservative,Labour
+1903,Fold1,Liberal Democrat,Liberal Democrat
+1904,Fold5,Liberal Democrat,Conservative
+1905,Fold5,Labour,Labour
+1906,Fold4,Conservative,Conservative
+1907,Fold2,Liberal Democrat,Labour
+1908,Fold5,Conservative,Conservative
+1909,Fold3,Liberal Democrat,Liberal Democrat
+1910,Fold2,Liberal Democrat,Liberal Democrat
+1912,Fold3,Conservative,Conservative
+1913,Fold5,Conservative,Conservative
+1914,Fold1,Labour,Labour
+1915,Fold3,Liberal Democrat,Labour
+1916,Fold1,Liberal Democrat,Liberal Democrat
+1917,Fold5,Conservative,Conservative
+1919,Fold1,Conservative,Conservative
+1920,Fold4,Conservative,Liberal Democrat
+1921,Fold2,Conservative,Conservative
+1922,Fold5,Liberal Democrat,Labour
+1924,Fold5,Labour,Labour
+1925,Fold2,Liberal Democrat,Labour
+1926,Fold3,Labour,Labour
+1927,Fold1,Conservative,Liberal Democrat
+1928,Fold2,Labour,Labour
+1929,Fold2,Liberal Democrat,Liberal Democrat
+1930,Fold5,Liberal Democrat,Liberal Democrat
+1932,Fold5,Conservative,Conservative
+1933,Fold3,Liberal Democrat,Liberal Democrat
+1934,Fold5,Conservative,Conservative
+1936,Fold2,Conservative,Conservative
+1938,Fold4,Labour,Conservative
+1939,Fold5,Liberal Democrat,Liberal Democrat
+1940,Fold2,Labour,Labour
+1941,Fold2,Labour,Conservative
+1942,Fold5,Liberal Democrat,Conservative
+1943,Fold5,Liberal Democrat,Liberal Democrat
+1944,Fold2,Liberal Democrat,Liberal Democrat
+1945,Fold2,Liberal Democrat,Conservative
+1946,Fold5,Conservative,Labour
+1947,Fold5,Liberal Democrat,Conservative
+1948,Fold3,Labour,Conservative
+1949,Fold1,Conservative,Conservative
+1950,Fold3,Conservative,Conservative
+1951,Fold3,Conservative,Conservative
+1952,Fold5,Labour,Conservative
+1953,Fold2,Liberal Democrat,Conservative
+1954,Fold1,Conservative,Labour
+1955,Fold2,Labour,Labour
+1956,Fold4,Liberal Democrat,Liberal Democrat
+1957,Fold3,Conservative,Conservative
+1959,Fold1,Liberal Democrat,Labour
+1960,Fold4,Liberal Democrat,Liberal Democrat
+1962,Fold4,Liberal Democrat,Labour
+1964,Fold2,Liberal Democrat,Liberal Democrat
+1965,Fold4,Labour,Conservative
+1966,Fold5,Labour,Labour
+1967,Fold4,Labour,Labour
+1968,Fold2,Liberal Democrat,Liberal Democrat
+1970,Fold4,Labour,Labour
+1971,Fold4,Liberal Democrat,Labour
+1973,Fold4,Liberal Democrat,Liberal Democrat
+1974,Fold3,Conservative,Conservative
+1975,Fold1,Liberal Democrat,Liberal Democrat
+1976,Fold4,Liberal Democrat,Liberal Democrat
+1977,Fold2,Conservative,Conservative
+1978,Fold2,Liberal Democrat,Liberal Democrat
+1979,Fold1,Labour,Liberal Democrat
+1980,Fold3,Liberal Democrat,Liberal Democrat
+1981,Fold5,Conservative,Labour
+1983,Fold2,Liberal Democrat,Labour
+1985,Fold1,Labour,Labour
+1986,Fold3,Labour,Liberal Democrat
+1988,Fold3,Liberal Democrat,Conservative
+1989,Fold3,Labour,Labour
+1990,Fold2,Conservative,Conservative
+1991,Fold2,Labour,Labour
+1992,Fold1,Liberal Democrat,Liberal Democrat
+1993,Fold1,Labour,Labour
+1994,Fold3,Conservative,Conservative
+1995,Fold5,Labour,Conservative
+1997,Fold4,Conservative,Conservative
+1999,Fold5,Liberal Democrat,Liberal Democrat
+2000,Fold2,Liberal Democrat,Conservative
+2001,Fold2,Liberal Democrat,Liberal Democrat
+2002,Fold4,Liberal Democrat,Labour
+2003,Fold1,Labour,Labour
+2004,Fold4,Labour,Conservative
+2005,Fold4,Conservative,Conservative
+2006,Fold2,Conservative,Conservative
+2008,Fold4,Conservative,Conservative
+2009,Fold4,Labour,Liberal Democrat
+2011,Fold5,Conservative,Conservative
+2012,Fold2,Labour,Conservative
+2013,Fold2,Liberal Democrat,Liberal Democrat
+2015,Fold1,Labour,Liberal Democrat
+2016,Fold3,Labour,Labour
+2017,Fold3,Liberal Democrat,Liberal Democrat
+2018,Fold2,Liberal Democrat,Liberal Democrat
+2019,Fold4,Liberal Democrat,Liberal Democrat
+2020,Fold3,Liberal Democrat,Liberal Democrat
+2021,Fold5,Liberal Democrat,Conservative
+2022,Fold5,Labour,Labour
+2024,Fold5,Labour,Liberal Democrat
+2025,Fold3,Liberal Democrat,Labour
+2026,Fold4,Labour,Labour
+2027,Fold1,Conservative,Labour
+2028,Fold3,Liberal Democrat,Liberal Democrat
+2029,Fold4,Labour,Liberal Democrat
+2030,Fold2,Conservative,Labour
+2031,Fold3,Conservative,Conservative
+2032,Fold2,Conservative,Conservative
+2033,Fold4,Liberal Democrat,Liberal Democrat
+2034,Fold1,Labour,Labour
+2035,Fold2,Labour,Liberal Democrat
+2036,Fold3,Labour,Labour
+2037,Fold1,Liberal Democrat,Labour
+2038,Fold4,Conservative,Conservative
+2039,Fold2,Liberal Democrat,Liberal Democrat
+2040,Fold3,Conservative,Conservative
+2042,Fold2,Labour,Conservative
+2044,Fold2,Labour,Labour
+2046,Fold3,Liberal Democrat,Liberal Democrat
+2047,Fold3,Labour,Labour
+2049,Fold2,Liberal Democrat,Liberal Democrat
+2050,Fold1,Conservative,Conservative
+2051,Fold3,Conservative,Labour
+2053,Fold4,Labour,Conservative
+2054,Fold4,Liberal Democrat,Labour
+2055,Fold1,Liberal Democrat,Liberal Democrat
+2057,Fold4,Liberal Democrat,Labour
+2060,Fold3,Conservative,Conservative
+2061,Fold1,Labour,Labour
+2062,Fold2,Labour,Labour
+2063,Fold4,Labour,Labour
+2064,Fold1,Labour,Conservative
+2065,Fold3,Labour,Liberal Democrat
+2067,Fold1,Liberal Democrat,Liberal Democrat
+2068,Fold5,Labour,Labour
+2069,Fold1,Conservative,Conservative
+2071,Fold2,Liberal Democrat,Labour
+2073,Fold2,Liberal Democrat,Liberal Democrat
+2074,Fold3,Labour,Labour
+2075,Fold3,Labour,Labour
+2078,Fold2,Conservative,Liberal Democrat
+2079,Fold1,Labour,Conservative
+2080,Fold5,Conservative,Conservative
+2081,Fold3,Labour,Liberal Democrat
+2084,Fold2,Liberal Democrat,Liberal Democrat
+2085,Fold1,Conservative,Liberal Democrat
+2086,Fold5,Labour,Labour
+2087,Fold2,Liberal Democrat,Liberal Democrat
+2088,Fold4,Labour,Liberal Democrat
+2089,Fold2,Labour,Labour
+2090,Fold2,Liberal Democrat,Labour
+2091,Fold2,Conservative,Labour
+2092,Fold1,Conservative,Conservative
+2093,Fold1,Labour,Labour
+2094,Fold4,Liberal Democrat,Conservative
+2095,Fold2,Labour,Labour
+2097,Fold5,Conservative,Conservative
+2098,Fold4,Labour,Labour
+2099,Fold4,Labour,Liberal Democrat
+2100,Fold5,Labour,Labour
+2101,Fold4,Labour,Labour
+2102,Fold1,Liberal Democrat,Conservative
+2103,Fold4,Conservative,Conservative
+2104,Fold2,Conservative,Conservative
+2105,Fold3,Conservative,Labour
+2106,Fold4,Labour,Labour
+2108,Fold2,Labour,Labour
+2109,Fold3,Conservative,Conservative
+2111,Fold5,Liberal Democrat,Liberal Democrat
+2112,Fold4,Labour,Liberal Democrat
+2114,Fold1,Conservative,Labour
+2115,Fold2,Liberal Democrat,Liberal Democrat
+2116,Fold4,Conservative,Conservative
+2117,Fold2,Conservative,Conservative
+2118,Fold1,Labour,Conservative
+2119,Fold1,Liberal Democrat,Liberal Democrat
+2122,Fold1,Conservative,Liberal Democrat
+2123,Fold3,Labour,Labour
+2124,Fold3,Liberal Democrat,Liberal Democrat
+2125,Fold4,Liberal Democrat,Liberal Democrat
+2127,Fold4,Liberal Democrat,Liberal Democrat
+2128,Fold4,Liberal Democrat,Liberal Democrat
+2129,Fold1,Labour,Labour
+2131,Fold2,Labour,Liberal Democrat
+2132,Fold4,Liberal Democrat,Liberal Democrat
+2133,Fold4,Conservative,Labour
+2134,Fold2,Conservative,Conservative
+2135,Fold2,Liberal Democrat,Liberal Democrat
+2136,Fold1,Conservative,Conservative
+2138,Fold4,Liberal Democrat,Liberal Democrat
+2139,Fold2,Liberal Democrat,Liberal Democrat
+2143,Fold2,Labour,Labour
+2144,Fold2,Labour,Labour
+2145,Fold2,Liberal Democrat,Conservative
+2146,Fold3,Liberal Democrat,Conservative
+2147,Fold1,Liberal Democrat,Conservative
+2148,Fold3,Labour,Labour
+2149,Fold1,Conservative,Labour
+2151,Fold5,Liberal Democrat,Liberal Democrat
+2153,Fold3,Labour,Liberal Democrat
+2155,Fold1,Liberal Democrat,Labour
+2156,Fold2,Labour,Labour
+2157,Fold5,Conservative,Conservative
+2158,Fold1,Liberal Democrat,Liberal Democrat
+2159,Fold1,Liberal Democrat,Labour
+2160,Fold1,Conservative,Labour
+2161,Fold5,Labour,Conservative
+2162,Fold2,Conservative,Conservative
+2163,Fold2,Conservative,Conservative
+2164,Fold3,Liberal Democrat,Labour
+2166,Fold1,Liberal Democrat,Conservative
+2168,Fold1,Liberal Democrat,Liberal Democrat
+2169,Fold5,Liberal Democrat,Liberal Democrat
+2170,Fold1,Labour,Labour
+2171,Fold2,Conservative,Liberal Democrat
+2172,Fold1,Labour,Liberal Democrat
+2173,Fold1,Labour,Labour
+2174,Fold1,Labour,Conservative
+2175,Fold3,Conservative,Conservative
+2176,Fold5,Labour,Liberal Democrat
+2177,Fold3,Conservative,Conservative
+2178,Fold5,Conservative,Conservative
+2179,Fold4,Labour,Labour
+2180,Fold4,Conservative,Conservative
+2181,Fold1,Liberal Democrat,Labour
+2182,Fold1,Liberal Democrat,Liberal Democrat
+2183,Fold3,Conservative,Conservative
+2184,Fold2,Conservative,Conservative
+2187,Fold4,Conservative,Conservative
+2188,Fold2,Labour,Labour
+2189,Fold3,Liberal Democrat,Labour
+2190,Fold1,Liberal Democrat,Liberal Democrat
+2191,Fold5,Conservative,Labour
+2192,Fold2,Conservative,Liberal Democrat
+2193,Fold3,Conservative,Conservative
+2194,Fold4,Conservative,Conservative
+2195,Fold4,Labour,Liberal Democrat
+2196,Fold2,Conservative,Conservative
+2197,Fold2,Labour,Conservative
+2198,Fold5,Conservative,Labour
+2199,Fold4,Conservative,Liberal Democrat
+2200,Fold3,Liberal Democrat,Labour
+2201,Fold2,Labour,Labour
+2203,Fold5,Conservative,Conservative
+2204,Fold3,Liberal Democrat,Liberal Democrat
+2205,Fold1,Labour,Liberal Democrat
+2207,Fold4,Conservative,Conservative
+2208,Fold3,Liberal Democrat,Labour
+2209,Fold5,Liberal Democrat,Labour
+2210,Fold5,Liberal Democrat,Liberal Democrat
+2211,Fold3,Liberal Democrat,Liberal Democrat
+2213,Fold2,Labour,Labour
+2215,Fold4,Liberal Democrat,Liberal Democrat
+2216,Fold5,Labour,Labour
+2217,Fold3,Liberal Democrat,Liberal Democrat
+2218,Fold1,Labour,Labour
+2219,Fold2,Liberal Democrat,Labour
+2220,Fold3,Liberal Democrat,Liberal Democrat
+2221,Fold3,Labour,Liberal Democrat
+2222,Fold4,Conservative,Conservative
+2223,Fold2,Liberal Democrat,Liberal Democrat
+2226,Fold2,Labour,Labour
+2227,Fold3,Liberal Democrat,Liberal Democrat
+2228,Fold3,Liberal Democrat,Labour
+2229,Fold3,Liberal Democrat,Labour
+2230,Fold3,Conservative,Conservative
+2231,Fold4,Labour,Labour
+2232,Fold1,Conservative,Conservative
+2234,Fold5,Labour,Labour
+2236,Fold3,Liberal Democrat,Conservative
+2238,Fold4,Labour,Liberal Democrat
+2239,Fold2,Liberal Democrat,Liberal Democrat
+2241,Fold4,Conservative,Labour
+2242,Fold3,Labour,Labour
+2243,Fold5,Conservative,Conservative
+2244,Fold2,Labour,Liberal Democrat
+2245,Fold5,Conservative,Conservative
+2246,Fold4,Conservative,Liberal Democrat
+2247,Fold3,Conservative,Conservative
+2248,Fold4,Liberal Democrat,Labour
+2249,Fold5,Conservative,Conservative
+2250,Fold2,Labour,Conservative
+2253,Fold4,Conservative,Conservative
+2254,Fold4,Conservative,Conservative
+2255,Fold5,Conservative,Labour
+2258,Fold3,Liberal Democrat,Labour
+2260,Fold1,Conservative,Liberal Democrat
+2261,Fold1,Conservative,Conservative
+2262,Fold3,Labour,Labour
+2264,Fold1,Labour,Labour
+2265,Fold5,Conservative,Conservative
+2266,Fold3,Liberal Democrat,Liberal Democrat
+2267,Fold2,Conservative,Labour
+2268,Fold4,Labour,Conservative
+2270,Fold4,Labour,Labour
+2271,Fold1,Labour,Labour
+2273,Fold1,Liberal Democrat,Labour
+2274,Fold3,Conservative,Conservative
+2275,Fold5,Labour,Labour
+2276,Fold4,Labour,Liberal Democrat
+2279,Fold4,Conservative,Conservative
+2280,Fold2,Conservative,Labour
+2282,Fold4,Liberal Democrat,Liberal Democrat
+2283,Fold1,Labour,Labour
+2284,Fold1,Liberal Democrat,Labour
+2285,Fold4,Labour,Labour
+2287,Fold4,Liberal Democrat,Liberal Democrat
+2288,Fold4,Liberal Democrat,Liberal Democrat
+2289,Fold2,Conservative,Labour
+2290,Fold5,Conservative,Conservative
+2291,Fold1,Liberal Democrat,Labour
+2292,Fold5,Liberal Democrat,Liberal Democrat
+2293,Fold4,Conservative,Liberal Democrat
+2294,Fold4,Conservative,Labour
+2295,Fold2,Labour,Labour
+2296,Fold5,Liberal Democrat,Liberal Democrat
+2297,Fold3,Labour,Liberal Democrat
+2298,Fold5,Liberal Democrat,Liberal Democrat
+2300,Fold1,Conservative,Conservative
+2301,Fold2,Labour,Liberal Democrat
+2302,Fold2,Conservative,Conservative
+2303,Fold5,Liberal Democrat,Liberal Democrat
+2304,Fold1,Liberal Democrat,Liberal Democrat
+2306,Fold2,Liberal Democrat,Conservative
+2307,Fold3,Conservative,Labour
+2308,Fold4,Conservative,Conservative
+2309,Fold5,Labour,Labour
+2310,Fold3,Conservative,Liberal Democrat
+2311,Fold3,Labour,Labour
+2312,Fold2,Conservative,Conservative
+2314,Fold4,Liberal Democrat,Liberal Democrat
+2315,Fold1,Labour,Labour
+2316,Fold5,Labour,Labour
+2317,Fold1,Conservative,Liberal Democrat
+2318,Fold4,Conservative,Conservative
+2319,Fold5,Conservative,Conservative
+2320,Fold4,Conservative,Labour
+2321,Fold2,Labour,Conservative
+2322,Fold5,Liberal Democrat,Liberal Democrat
+2323,Fold2,Liberal Democrat,Conservative
+2324,Fold5,Liberal Democrat,Liberal Democrat
+2325,Fold3,Liberal Democrat,Labour
+2326,Fold3,Conservative,Conservative
+2327,Fold1,Labour,Liberal Democrat
+2329,Fold5,Labour,Conservative
+2330,Fold2,Conservative,Conservative
+2331,Fold5,Labour,Labour
+2332,Fold4,Liberal Democrat,Liberal Democrat
+2333,Fold4,Labour,Labour
+2334,Fold3,Liberal Democrat,Liberal Democrat
+2336,Fold4,Conservative,Labour
+2337,Fold1,Conservative,Labour
+2338,Fold5,Conservative,Conservative
+2339,Fold3,Labour,Labour
+2341,Fold2,Conservative,Liberal Democrat
+2342,Fold2,Liberal Democrat,Liberal Democrat
+2343,Fold5,Labour,Labour
+2344,Fold4,Liberal Democrat,Liberal Democrat
+2345,Fold3,Labour,Conservative
+2346,Fold5,Liberal Democrat,Liberal Democrat
+2348,Fold3,Labour,Labour
+2349,Fold5,Conservative,Conservative
+2351,Fold3,Liberal Democrat,Liberal Democrat
+2352,Fold4,Labour,Labour
+2353,Fold4,Labour,Labour
+2354,Fold1,Labour,Liberal Democrat
+2355,Fold1,Labour,Labour
+2356,Fold2,Conservative,Labour
+2357,Fold1,Labour,Liberal Democrat
+2358,Fold5,Conservative,Conservative
+2360,Fold2,Liberal Democrat,Conservative
+2361,Fold4,Liberal Democrat,Liberal Democrat
+2362,Fold2,Labour,Labour
+2363,Fold4,Labour,Conservative
+2364,Fold4,Conservative,Conservative
+2365,Fold1,Conservative,Conservative
+2366,Fold1,Labour,Conservative
+2367,Fold3,Labour,Liberal Democrat
+2368,Fold1,Conservative,Conservative
+2369,Fold5,Labour,Liberal Democrat
+2370,Fold3,Labour,Labour
+2371,Fold3,Conservative,Conservative
+2372,Fold3,Liberal Democrat,Liberal Democrat
+2374,Fold2,Conservative,Conservative
+2375,Fold1,Conservative,Labour
+2377,Fold1,Liberal Democrat,Liberal Democrat
+2378,Fold2,Liberal Democrat,Labour
+2379,Fold2,Liberal Democrat,Labour
+2380,Fold5,Conservative,Conservative
+2381,Fold5,Liberal Democrat,Liberal Democrat
+2382,Fold2,Conservative,Conservative
+2383,Fold1,Conservative,Labour
+2384,Fold5,Conservative,Conservative
+2386,Fold1,Conservative,Conservative
+2387,Fold3,Labour,Labour
+2388,Fold3,Labour,Labour
+2389,Fold1,Labour,Liberal Democrat
+2391,Fold5,Labour,Labour
+2392,Fold3,Conservative,Labour
+2393,Fold2,Conservative,Labour
+2395,Fold5,Liberal Democrat,Liberal Democrat
+2396,Fold3,Liberal Democrat,Liberal Democrat
+2397,Fold5,Conservative,Liberal Democrat
+2398,Fold5,Labour,Liberal Democrat
+2399,Fold4,Labour,Labour
+2400,Fold2,Conservative,Liberal Democrat
+2401,Fold1,Labour,Liberal Democrat
+2402,Fold2,Liberal Democrat,Liberal Democrat
+2403,Fold4,Labour,Labour
+2404,Fold5,Labour,Labour
+2405,Fold3,Labour,Conservative
+2406,Fold3,Conservative,Conservative
+2407,Fold3,Labour,Labour
+2408,Fold5,Liberal Democrat,Liberal Democrat
+2410,Fold5,Conservative,Conservative
+2411,Fold4,Labour,Labour
+2412,Fold1,Conservative,Labour
+2413,Fold5,Conservative,Conservative
+2414,Fold3,Conservative,Conservative
+2415,Fold1,Liberal Democrat,Labour
+2417,Fold1,Conservative,Conservative
+2418,Fold4,Liberal Democrat,Liberal Democrat
+2419,Fold1,Labour,Conservative
+2420,Fold1,Labour,Labour
+2422,Fold4,Conservative,Conservative
+2423,Fold1,Liberal Democrat,Conservative
+2424,Fold4,Conservative,Conservative
+2425,Fold1,Labour,Labour
+2426,Fold4,Labour,Labour
+2427,Fold1,Liberal Democrat,Liberal Democrat
+2428,Fold3,Conservative,Conservative
+2429,Fold3,Labour,Labour
+2430,Fold5,Labour,Conservative
+2432,Fold5,Liberal Democrat,Liberal Democrat
+2434,Fold1,Conservative,Conservative
+2435,Fold1,Liberal Democrat,Labour
+2436,Fold4,Labour,Labour
+2437,Fold4,Conservative,Conservative
+2438,Fold3,Labour,Labour
+2440,Fold5,Conservative,Conservative
+2441,Fold5,Labour,Labour
+2442,Fold3,Liberal Democrat,Labour
+2443,Fold2,Conservative,Conservative
+2444,Fold3,Conservative,Conservative
+2446,Fold5,Liberal Democrat,Labour
+2447,Fold4,Labour,Labour
+2448,Fold2,Liberal Democrat,Conservative
+2449,Fold5,Labour,Labour
+2450,Fold2,Liberal Democrat,Labour
+2452,Fold4,Liberal Democrat,Labour
+2453,Fold1,Liberal Democrat,Liberal Democrat
+2454,Fold5,Labour,Labour
+2455,Fold2,Conservative,Conservative
+2456,Fold2,Liberal Democrat,Liberal Democrat
+2457,Fold2,Labour,Labour
+2459,Fold5,Labour,Liberal Democrat
+2462,Fold5,Labour,Labour
+2463,Fold3,Conservative,Liberal Democrat
+2464,Fold4,Conservative,Conservative
+2465,Fold1,Labour,Labour
+2466,Fold5,Liberal Democrat,Liberal Democrat
+2468,Fold1,Liberal Democrat,Conservative
+2469,Fold1,Liberal Democrat,Liberal Democrat
+2470,Fold3,Labour,Labour
+2471,Fold1,Labour,Conservative
+2473,Fold4,Labour,Labour
+2474,Fold3,Conservative,Conservative
+2475,Fold3,Labour,Labour
+2476,Fold4,Conservative,Conservative
+2477,Fold4,Conservative,Conservative
+2480,Fold2,Liberal Democrat,Liberal Democrat
+2481,Fold4,Labour,Conservative
+2483,Fold1,Liberal Democrat,Liberal Democrat
+2485,Fold1,Liberal Democrat,Labour
+2486,Fold2,Conservative,Conservative
+2487,Fold4,Liberal Democrat,Liberal Democrat
+2488,Fold2,Labour,Conservative
+2489,Fold3,Conservative,Conservative
+2490,Fold2,Liberal Democrat,Liberal Democrat
+2491,Fold1,Labour,Labour
+2492,Fold5,Liberal Democrat,Liberal Democrat
+2493,Fold2,Liberal Democrat,Conservative
+2494,Fold1,Labour,Liberal Democrat
+2495,Fold2,Conservative,Labour
+2496,Fold5,Labour,Labour
+2497,Fold3,Liberal Democrat,Liberal Democrat
+2499,Fold3,Conservative,Labour
+2501,Fold1,Conservative,Conservative
+2506,Fold3,Liberal Democrat,Labour
+2507,Fold2,Labour,Labour
+2508,Fold4,Conservative,Conservative
+2509,Fold5,Conservative,Conservative
+2511,Fold3,Liberal Democrat,Liberal Democrat
+2512,Fold3,Liberal Democrat,Liberal Democrat
+2513,Fold4,Labour,Labour
+2515,Fold2,Liberal Democrat,Conservative
+2517,Fold2,Labour,Labour
+2518,Fold5,Liberal Democrat,Labour
+2519,Fold5,Labour,Conservative
+2520,Fold1,Liberal Democrat,Conservative
+2521,Fold5,Labour,Conservative
+2522,Fold1,Liberal Democrat,Liberal Democrat
+2523,Fold3,Liberal Democrat,Conservative
+2524,Fold2,Conservative,Conservative
+2525,Fold1,Conservative,Conservative
+2526,Fold4,Conservative,Conservative
+2527,Fold2,Conservative,Conservative
+2528,Fold5,Conservative,Conservative
+2529,Fold1,Conservative,Conservative
+2530,Fold2,Liberal Democrat,Liberal Democrat
+2531,Fold5,Conservative,Conservative
+2533,Fold3,Liberal Democrat,Liberal Democrat
+2535,Fold5,Liberal Democrat,Liberal Democrat
+2536,Fold1,Conservative,Conservative
+2537,Fold4,Labour,Liberal Democrat
+2538,Fold2,Liberal Democrat,Labour
+2539,Fold2,Liberal Democrat,Liberal Democrat
+2540,Fold3,Labour,Labour
+2542,Fold1,Labour,Labour
+2543,Fold1,Labour,Labour
+2544,Fold2,Labour,Labour
+2545,Fold4,Labour,Liberal Democrat
+2546,Fold3,Conservative,Liberal Democrat
+2547,Fold1,Liberal Democrat,Liberal Democrat
+2548,Fold1,Labour,Conservative
+2549,Fold3,Labour,Labour
+2550,Fold5,Liberal Democrat,Liberal Democrat
+2553,Fold4,Conservative,Conservative
+2554,Fold4,Labour,Labour
+2556,Fold4,Liberal Democrat,Liberal Democrat
+2557,Fold3,Labour,Labour
+2560,Fold5,Liberal Democrat,Liberal Democrat
+2561,Fold3,Labour,Labour
+2563,Fold1,Liberal Democrat,Labour
+2564,Fold1,Liberal Democrat,Liberal Democrat
+2565,Fold1,Liberal Democrat,Conservative
+2566,Fold4,Conservative,Conservative
+2567,Fold3,Labour,Liberal Democrat
+2569,Fold2,Conservative,Labour
+2572,Fold4,Liberal Democrat,Liberal Democrat
+2574,Fold1,Liberal Democrat,Liberal Democrat
+2576,Fold1,Conservative,Labour
+2577,Fold5,Liberal Democrat,Labour
+2578,Fold5,Liberal Democrat,Labour
+2579,Fold3,Labour,Labour
+2581,Fold5,Liberal Democrat,Liberal Democrat
+2582,Fold3,Liberal Democrat,Liberal Democrat
+2583,Fold2,Labour,Labour
+2584,Fold1,Labour,Liberal Democrat
+2585,Fold5,Conservative,Labour
+2586,Fold4,Liberal Democrat,Conservative
+2587,Fold1,Liberal Democrat,Liberal Democrat
+2589,Fold2,Conservative,Conservative
+2590,Fold1,Labour,Labour
+2591,Fold1,Liberal Democrat,Liberal Democrat
+2592,Fold5,Liberal Democrat,Labour
+2593,Fold3,Liberal Democrat,Liberal Democrat
+2598,Fold3,Conservative,Conservative
+2600,Fold2,Conservative,Conservative
+2602,Fold1,Conservative,Conservative
+2604,Fold5,Liberal Democrat,Liberal Democrat
+2605,Fold1,Liberal Democrat,Labour
+2607,Fold2,Liberal Democrat,Conservative
+2608,Fold3,Labour,Labour
+2609,Fold4,Conservative,Conservative
+2610,Fold3,Conservative,Conservative
+2611,Fold4,Labour,Labour
+2614,Fold5,Liberal Democrat,Conservative
+2615,Fold1,Liberal Democrat,Liberal Democrat
+2616,Fold5,Conservative,Conservative
+2617,Fold3,Labour,Labour
+2618,Fold4,Conservative,Labour
+2619,Fold4,Labour,Conservative
+2621,Fold2,Liberal Democrat,Liberal Democrat
+2624,Fold3,Conservative,Conservative
+2625,Fold3,Liberal Democrat,Labour
+2626,Fold3,Labour,Labour
+2627,Fold5,Liberal Democrat,Conservative
+2628,Fold4,Liberal Democrat,Liberal Democrat
+2629,Fold5,Labour,Conservative
+2630,Fold1,Conservative,Conservative
+2632,Fold3,Liberal Democrat,Labour
+2633,Fold3,Labour,Conservative
+2636,Fold5,Labour,Labour
+2638,Fold2,Labour,Labour
+2639,Fold4,Labour,Labour
+2640,Fold2,Conservative,Labour
+2641,Fold1,Labour,Labour
+2642,Fold4,Liberal Democrat,Labour
+2643,Fold1,Conservative,Conservative
+2644,Fold4,Conservative,Conservative
+2645,Fold1,Labour,Labour
+2646,Fold5,Conservative,Conservative
+2647,Fold3,Liberal Democrat,Liberal Democrat
+2648,Fold4,Labour,Labour
+2649,Fold4,Liberal Democrat,Liberal Democrat
+2650,Fold4,Conservative,Conservative
+2651,Fold4,Conservative,Labour
+2654,Fold2,Conservative,Conservative
+2655,Fold5,Labour,Labour
+2656,Fold2,Conservative,Conservative
+2657,Fold5,Liberal Democrat,Liberal Democrat
+2659,Fold5,Labour,Labour
+2660,Fold1,Liberal Democrat,Liberal Democrat
+2661,Fold1,Liberal Democrat,Labour
+2662,Fold4,Labour,Labour
+2663,Fold1,Conservative,Labour
+2664,Fold4,Labour,Labour
+2665,Fold3,Liberal Democrat,Labour
+2666,Fold3,Labour,Liberal Democrat
+2667,Fold5,Labour,Labour
+2669,Fold3,Labour,Labour
+2670,Fold5,Conservative,Liberal Democrat
+2672,Fold3,Conservative,Labour
+2673,Fold3,Liberal Democrat,Liberal Democrat
+2674,Fold4,Labour,Labour
+2676,Fold4,Labour,Liberal Democrat
+2677,Fold1,Labour,Labour
+2680,Fold3,Labour,Conservative
+2681,Fold5,Conservative,Conservative
+2682,Fold4,Conservative,Conservative
+2683,Fold3,Liberal Democrat,Liberal Democrat
+2684,Fold3,Conservative,Conservative
+2685,Fold3,Labour,Labour
+2687,Fold4,Labour,Conservative
+2688,Fold4,Conservative,Labour
+2690,Fold1,Liberal Democrat,Liberal Democrat
+2692,Fold3,Conservative,Conservative
+2693,Fold2,Conservative,Conservative
+2694,Fold1,Liberal Democrat,Liberal Democrat
+2695,Fold2,Liberal Democrat,Liberal Democrat
+2696,Fold4,Labour,Labour
+2698,Fold1,Liberal Democrat,Liberal Democrat
+2700,Fold3,Conservative,Labour
+2701,Fold4,Liberal Democrat,Labour
+2702,Fold1,Liberal Democrat,Conservative
+2703,Fold4,Labour,Labour
+2704,Fold3,Conservative,Liberal Democrat
+2707,Fold4,Labour,Conservative
+2708,Fold4,Labour,Conservative
+2709,Fold2,Liberal Democrat,Labour
+2711,Fold3,Liberal Democrat,Liberal Democrat
+2712,Fold5,Conservative,Conservative
+2713,Fold4,Conservative,Conservative
+2714,Fold3,Liberal Democrat,Labour
+2715,Fold1,Labour,Liberal Democrat
+2717,Fold2,Liberal Democrat,Liberal Democrat
+2718,Fold1,Liberal Democrat,Liberal Democrat
+2719,Fold3,Conservative,Conservative
+2720,Fold5,Liberal Democrat,Liberal Democrat
+2721,Fold5,Conservative,Conservative
+2723,Fold2,Conservative,Conservative
+2724,Fold2,Liberal Democrat,Liberal Democrat
+2725,Fold3,Conservative,Conservative
+2726,Fold1,Conservative,Conservative
+2727,Fold2,Liberal Democrat,Conservative
+2728,Fold4,Conservative,Conservative
+2729,Fold4,Labour,Labour
+2730,Fold2,Liberal Democrat,Liberal Democrat
+2731,Fold1,Conservative,Conservative
+2732,Fold2,Liberal Democrat,Labour
+2733,Fold2,Conservative,Labour
+2734,Fold5,Liberal Democrat,Labour
+2735,Fold2,Liberal Democrat,Labour
+2738,Fold3,Labour,Liberal Democrat
+2740,Fold1,Labour,Conservative
+2741,Fold1,Labour,Conservative
+2742,Fold3,Liberal Democrat,Conservative
+2745,Fold1,Conservative,Labour
+2746,Fold4,Liberal Democrat,Labour
+2747,Fold3,Conservative,Liberal Democrat
+2748,Fold4,Conservative,Conservative
+2749,Fold4,Conservative,Conservative
+2751,Fold2,Labour,Labour
+2753,Fold1,Liberal Democrat,Liberal Democrat
+2754,Fold3,Labour,Labour
+2757,Fold4,Conservative,Conservative
+2758,Fold3,Liberal Democrat,Conservative
+2759,Fold4,Liberal Democrat,Labour
+2760,Fold4,Liberal Democrat,Labour
+2761,Fold3,Liberal Democrat,Liberal Democrat
+2762,Fold1,Liberal Democrat,Liberal Democrat
+2764,Fold4,Liberal Democrat,Labour
+2765,Fold1,Liberal Democrat,Conservative
+2766,Fold3,Conservative,Labour
+2767,Fold5,Labour,Conservative
+2769,Fold2,Labour,Conservative
+2770,Fold3,Labour,Labour
+2771,Fold1,Labour,Labour
+2772,Fold3,Liberal Democrat,Liberal Democrat
+2774,Fold2,Liberal Democrat,Conservative
+2775,Fold5,Labour,Labour
+2776,Fold1,Labour,Labour
+2780,Fold4,Conservative,Liberal Democrat
+2781,Fold5,Labour,Labour
+2782,Fold1,Conservative,Conservative
+2783,Fold3,Liberal Democrat,Liberal Democrat
+2784,Fold5,Conservative,Labour
+2785,Fold5,Conservative,Labour
+2786,Fold3,Labour,Labour
+2787,Fold3,Liberal Democrat,Liberal Democrat
+2788,Fold3,Liberal Democrat,Liberal Democrat
+2789,Fold5,Liberal Democrat,Conservative
+2790,Fold2,Liberal Democrat,Liberal Democrat
+2791,Fold4,Liberal Democrat,Conservative
+2792,Fold2,Labour,Labour
+2793,Fold2,Labour,Labour
+2794,Fold2,Labour,Labour
+2796,Fold5,Liberal Democrat,Labour
+2797,Fold1,Conservative,Conservative
+2798,Fold5,Labour,Liberal Democrat
+2799,Fold2,Labour,Labour
+2800,Fold3,Conservative,Conservative
+2801,Fold4,Liberal Democrat,Liberal Democrat
+2802,Fold1,Labour,Labour
+2803,Fold4,Conservative,Labour
+2804,Fold3,Liberal Democrat,Labour
+2805,Fold5,Liberal Democrat,Liberal Democrat
+2806,Fold4,Liberal Democrat,Labour
+2807,Fold5,Labour,Labour
+2808,Fold5,Liberal Democrat,Liberal Democrat
+2809,Fold3,Labour,Labour
+2810,Fold2,Liberal Democrat,Labour
+2811,Fold3,Labour,Conservative
+2812,Fold4,Conservative,Liberal Democrat
+2813,Fold1,Conservative,Conservative
+2814,Fold2,Labour,Liberal Democrat
+2815,Fold2,Labour,Labour
+2816,Fold5,Labour,Labour
+2817,Fold5,Conservative,Conservative
+2818,Fold1,Labour,Labour
+2822,Fold2,Labour,Labour
+2823,Fold4,Liberal Democrat,Liberal Democrat
+2824,Fold3,Labour,Conservative
+2826,Fold5,Conservative,Conservative
+2827,Fold5,Conservative,Labour
+2828,Fold1,Labour,Labour
+2830,Fold3,Conservative,Conservative
+2831,Fold1,Liberal Democrat,Labour
+2833,Fold1,Liberal Democrat,Liberal Democrat
+2834,Fold2,Conservative,Conservative
+2836,Fold1,Conservative,Conservative
+2837,Fold1,Liberal Democrat,Liberal Democrat
+2838,Fold3,Labour,Labour
+2840,Fold5,Liberal Democrat,Liberal Democrat
+2842,Fold4,Conservative,Conservative
+2844,Fold4,Liberal Democrat,Labour
+2845,Fold4,Liberal Democrat,Liberal Democrat
+2846,Fold5,Liberal Democrat,Liberal Democrat
+2848,Fold2,Labour,Liberal Democrat
+2849,Fold5,Liberal Democrat,Labour
+2850,Fold1,Liberal Democrat,Liberal Democrat
+2851,Fold2,Liberal Democrat,Labour
+2852,Fold4,Conservative,Liberal Democrat
+2853,Fold5,Conservative,Conservative
+2856,Fold2,Conservative,Liberal Democrat
+2857,Fold4,Conservative,Labour
+2858,Fold5,Conservative,Liberal Democrat
+2859,Fold5,Labour,Conservative
+2860,Fold4,Conservative,Liberal Democrat
+2861,Fold3,Liberal Democrat,Liberal Democrat
+2862,Fold3,Conservative,Liberal Democrat
+2864,Fold2,Liberal Democrat,Liberal Democrat
+2865,Fold3,Liberal Democrat,Liberal Democrat
+2866,Fold2,Liberal Democrat,Conservative
+2868,Fold1,Conservative,Conservative
+2869,Fold3,Conservative,Liberal Democrat
+2870,Fold4,Liberal Democrat,Conservative
+2872,Fold1,Labour,Conservative
+2873,Fold4,Labour,Labour
+2876,Fold2,Liberal Democrat,Conservative
+2879,Fold4,Liberal Democrat,Liberal Democrat
+2882,Fold2,Liberal Democrat,Liberal Democrat
+2883,Fold5,Labour,Labour
+2884,Fold5,Liberal Democrat,Labour
+2886,Fold4,Conservative,Conservative
+2887,Fold4,Liberal Democrat,Liberal Democrat
+2889,Fold5,Conservative,Conservative
+2890,Fold5,Liberal Democrat,Labour
+2891,Fold4,Liberal Democrat,Liberal Democrat
+2892,Fold2,Liberal Democrat,Liberal Democrat
+2893,Fold5,Labour,Labour
+2894,Fold1,Liberal Democrat,Labour
+2896,Fold5,Labour,Labour
+2897,Fold5,Labour,Labour
+2899,Fold4,Liberal Democrat,Liberal Democrat
+2900,Fold5,Conservative,Conservative
+2901,Fold1,Conservative,Conservative
+2902,Fold2,Liberal Democrat,Liberal Democrat
+2903,Fold2,Labour,Liberal Democrat
+2904,Fold4,Labour,Labour
+2906,Fold5,Liberal Democrat,Liberal Democrat
+2907,Fold2,Labour,Labour
+2908,Fold4,Labour,Labour
+2910,Fold4,Labour,Conservative
+2911,Fold4,Conservative,Labour
+2912,Fold1,Liberal Democrat,Labour
+2915,Fold5,Liberal Democrat,Liberal Democrat
+2916,Fold4,Conservative,Conservative
+2917,Fold4,Labour,Liberal Democrat
+2918,Fold5,Liberal Democrat,Conservative
+2919,Fold5,Conservative,Labour
+2920,Fold2,Conservative,Conservative
+2921,Fold5,Liberal Democrat,Liberal Democrat
+2923,Fold2,Labour,Labour
+2924,Fold1,Labour,Liberal Democrat
+2926,Fold2,Conservative,Labour
+2927,Fold5,Labour,Labour
+2928,Fold4,Labour,Labour
+2929,Fold3,Conservative,Conservative
+2930,Fold4,Labour,Labour
+2932,Fold4,Conservative,Labour
+2933,Fold2,Labour,Labour
+2934,Fold5,Conservative,Liberal Democrat
+2935,Fold4,Conservative,Conservative
+2936,Fold4,Labour,Labour
+2937,Fold1,Liberal Democrat,Labour
+2939,Fold2,Conservative,Conservative
+2941,Fold4,Labour,Labour
+2942,Fold3,Conservative,Conservative
+2943,Fold4,Labour,Labour
+2944,Fold2,Conservative,Conservative
+2945,Fold4,Conservative,Conservative
+2946,Fold5,Liberal Democrat,Liberal Democrat
+2950,Fold5,Labour,Conservative
+2951,Fold5,Conservative,Conservative
+2952,Fold2,Liberal Democrat,Labour
+2953,Fold5,Liberal Democrat,Liberal Democrat
+2954,Fold2,Labour,Liberal Democrat
+2958,Fold4,Liberal Democrat,Liberal Democrat
+2960,Fold5,Liberal Democrat,Liberal Democrat
+2961,Fold4,Labour,Liberal Democrat
+2962,Fold3,Labour,Labour
+2963,Fold4,Labour,Labour
+2965,Fold2,Labour,Labour
+2966,Fold3,Labour,Conservative
+2968,Fold4,Liberal Democrat,Liberal Democrat
+2970,Fold3,Conservative,Liberal Democrat
+2971,Fold5,Liberal Democrat,Conservative
+2972,Fold3,Conservative,Conservative
+2973,Fold4,Conservative,Labour
+2974,Fold5,Labour,Liberal Democrat
+2975,Fold3,Labour,Labour
+2976,Fold1,Conservative,Conservative
+2977,Fold4,Liberal Democrat,Labour
+2978,Fold5,Liberal Democrat,Liberal Democrat
+2980,Fold4,Labour,Labour
+2981,Fold2,Conservative,Conservative
+2982,Fold1,Liberal Democrat,Liberal Democrat
+2983,Fold2,Liberal Democrat,Liberal Democrat
+2984,Fold5,Labour,Conservative
+2985,Fold2,Liberal Democrat,Liberal Democrat
+2986,Fold1,Conservative,Conservative
+2987,Fold5,Labour,Conservative
+2988,Fold2,Conservative,Conservative
+2989,Fold4,Conservative,Conservative
+2991,Fold1,Liberal Democrat,Liberal Democrat
+2992,Fold2,Conservative,Conservative
+2993,Fold1,Conservative,Labour
+2994,Fold2,Conservative,Conservative
+2995,Fold2,Conservative,Labour
+2996,Fold5,Liberal Democrat,Labour
+2997,Fold5,Conservative,Conservative
+2998,Fold2,Conservative,Conservative
+2999,Fold1,Conservative,Conservative
+3000,Fold3,Conservative,Conservative
