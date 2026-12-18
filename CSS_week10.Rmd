@@ -20,6 +20,7 @@ train_bes_emb <- read.csv("bes2019_train_emb.csv")
 test_bes_emb <- read.csv("bes2019_test_emb.csv")
 
 # merging both
-dplyr::left_join(train_bes, train_bes_emb, by = "row_id")
+train_bes_joined <- dplyr::left_join(train_bes, train_bes_emb, by = "row_id")
+test_bes_joined <- dplyr::left_join(test_bes, test_bes_emb, by = "row_id")
 ```
 
