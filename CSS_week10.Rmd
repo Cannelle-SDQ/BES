@@ -24,3 +24,25 @@ train_bes_joined <- dplyr::left_join(train_bes, train_bes_emb, by = "row_id")
 test_bes_joined <- dplyr::left_join(test_bes, test_bes_emb, by = "row_id")
 ```
 
+### Data cleaning
+
+```{r}
+# Missing values 
+colSums(is.na(train_bes_joined))
+
+# Cleaning variable p_growth
+clean_encoding <- function(x) {
+  x %>%
+    stringr::str_replace_all(stringr::fixed("Â£"), "£") %>%
+    stringr::str_replace_all(stringr::fixed("â€“"), "–") %>%
+    stringr::str_replace_all(stringr::fixed("â€™"), "'") %>%
+    stringr::str_squish()
+}
+
+train_bes_joined <- train_bes_joined %>%
+  mutate(across(where(is.character), clean_encoding))
+
+test_bes_joined <- test_bes_joined %>%
+  mutate(across(where(is.character), clean_encoding))
+
+```
