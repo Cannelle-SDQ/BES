@@ -1,0 +1,471 @@
+---
+title: "Group 2 — 2019 UK General Election Vote Choice"
+author:
+  - "Cannelle Boisdur"
+  - "ADD THE OTHER TEAM MEMBERS' FULL NAMES HERE"
+format: html
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+## 1. Data and preprocessing
+
+We predict the 2019 general election vote choice among Conservative, Labour and Liberal Democrat voters using 2,400 labelled training observations and 600 unlabelled test observations. We use only the supplied BES extract and the supplied frozen Transformer embeddings. The training sample is balanced across the three classes.
+
+We inspected variable types, unique values, missing values, duplicates, and categorical levels. We corrected the observed character-encoding problems and retained explicit non-response categories rather than treating them as numerical missing values. We exclude the random observation identifier from the predictors and remove the country variable because the finer-grained region already identifies the nation. The identifier is used solely to align observations and construct the submission. The combined lexical models also retain the supplied word count as a measure of response length.
+
+All learned text transformations, dummy encoding, scaling and model fitting are carried out using the training portion of a fold only. The test data are never used to learn preprocessing parameters, tune models or select ensemble weights.
+
+```{r}
+library(tidyverse)
+library(tidymodels)
+library(textrecipes)
+library(glmnet)
+
+train <- read_csv("bes2019_train.csv", show_col_types = FALSE)
+test <- read_csv("bes2019_test_features.csv", show_col_types = FALSE)
+
+glimpse(train)
+summary(train)
+colSums(is.na(train))
+sum(duplicated(select(train, -row_id)))
+train %>% count(vote_2019) %>% mutate(prop = n / sum(n))
+categorical_levels <- train %>% select(where(is.character), -text) %>% map(table)
+
+clean_encoding <- function(x) {
+  x %>%
+    stringr::str_replace_all(stringr::fixed("Â£"), "£") %>%
+    stringr::str_replace_all(stringr::fixed("â€“"), "–") %>%
+    stringr::str_replace_all(stringr::fixed("â€™"), "'") %>%
+    stringr::str_squish()
+}
+
+train <- train %>%
+  mutate(across(where(is.character), clean_encoding))
+
+test <- test %>%
+  mutate(across(where(is.character), clean_encoding))
+classes <- c("Conservative", "Labour", "Liberal Democrat")
+train <- train %>% mutate(
+  row_id = as.integer(row_id),
+  vote_2019 = factor(vote_2019, levels = classes)
+)
+test <- test %>% mutate(row_id = as.integer(row_id))
+stopifnot(nrow(train) == 2400, nrow(test) == 600,
+          !anyDuplicated(train$row_id), !anyDuplicated(test$row_id),
+          !anyNA(train$vote_2019))
+```
+
+
+## 2. Validation strategy and evaluation
+
+We use five stratified cross-validation folds (seed 123), shared by all models. Each fold contains 480 validation observations and 1,920 fitting observations. Our selection criterion is the unweighted mean of the three class-specific F1 scores, averaged across the five folds.
+
+For each class, we compute F1 directly as $2TP/(2TP+FP+FN)$; when a class receives no predictions, its F1 is zero rather than excluding that class from the macro average. This matches the three-class competition metric. The scores below are internal model-selection scores, not performance estimates on the blind test set.
+
+```{r}
+set.seed(123)
+folds <- vfold_cv(train, v = 5, strata = vote_2019)
+
+macro_f1_strict <- function(truth, prediction) {
+
+  classes <- c(
+    "Conservative",
+    "Labour",
+    "Liberal Democrat"
+  )
+
+  mat <- table(
+    factor(truth, levels = classes),
+    factor(prediction, levels = classes)
+  )
+
+  tp <- diag(mat)
+  fp <- colSums(mat) - tp
+  fn <- rowSums(mat) - tp
+
+  denominator <- 2 * tp + fp + fn
+
+  f1 <- ifelse(
+    denominator == 0,
+    0,
+    (2 * tp) / denominator
+  )
+
+  mean(f1)
+}
+
+score_models <- function(results) {
+
+  collect_predictions(results) %>%
+    group_by(.config, penalty, mixture, id) %>%
+    summarise(
+      macro_f1 = macro_f1_strict(
+        vote_2019,
+        .pred_class
+      ),
+      .groups = "drop"
+    ) %>%
+    group_by(.config, penalty, mixture) %>%
+    summarise(
+      mean_f1 = mean(macro_f1),
+      std_err = sd(macro_f1) / sqrt(n()),
+      .groups = "drop"
+    ) %>%
+    arrange(desc(mean_f1))
+}
+```
+
+
+## 3. Model specification
+
+We initially evaluated regularized multinomial logistic regression using only sociodemographic features (Macro-F1: 0.476) and only unigram TF-IDF (0.649). These exploratory runs motivated our final ensemble. To keep this document focused, those two baseline tuning searches are not rerun here.
+
+The final ensemble uses three complementary classifiers:
+
+- **M4:** unigram TF-IDF and tabular covariates, with Lasso regularization (selected penalty 0.008).
+- **M4b:** unigram and bigram TF-IDF with the same tabular covariates, with elastic-net regularization (selected penalty 0.02 and mixture 0.5).
+- **Embeddings:** the supplied frozen Transformer vectors, with Ridge-regularized multinomial logistic regression (selected lambda 0.1).
+
+We retain stopwords to preserve informative negations and phrases, filter tokens occurring fewer than three times, and limit vocabulary size to 3,000 terms. The textual representations and tabular preprocessing are estimated independently within each training fold.
+
+The following code specifies the original tuning grids. For a faster render, an optional local cache can reuse the predictions and scores already produced by the same workflow. Without that cache, the code fits and validates all three final component models and produces their test predictions from the original CSV files.
+
+```{r}
+model_m1 <- multinom_reg(
+  penalty = tune(),
+  mixture = tune()
+) %>% set_engine("glmnet") %>% set_mode("classification")
+
+recipe_m4 <- recipe(vote_2019 ~ ., data = train) %>%
+  update_role(row_id, new_role = "id") %>%
+  step_rm(any_of("countryW18")) %>%
+  step_novel(all_nominal_predictors(), -text) %>%
+  step_normalize(all_numeric_predictors()) %>%
+  step_dummy(all_nominal_predictors(), -text) %>%
+  step_tokenize(text) %>%
+  step_tokenfilter(text, min_times = 3, max_tokens = 3000) %>%
+  step_tfidf(text) %>%
+  step_zv(all_predictors())
+
+workflow_m4 <- workflow() %>%
+  add_recipe(recipe_m4) %>%
+  add_model(model_m1)
+
+grid_m4 <- tidyr::crossing(
+  penalty = c(0.008, 0.02, 0.1),
+  mixture = c(0, 0.5, 1)
+)
+
+recipe_m4b <- recipe(vote_2019 ~ ., data = train) %>%
+  update_role(row_id, new_role = "id") %>%
+  step_rm(any_of("countryW18")) %>%
+
+  step_novel(all_nominal_predictors(), -text) %>%
+  step_normalize(all_numeric_predictors()) %>%
+  step_dummy(all_nominal_predictors(), -text) %>%
+
+  step_tokenize(
+    text,
+    token = "ngrams",
+    options = list(n = 2L, n_min = 1L)
+  ) %>%
+
+  step_tokenfilter(
+    text,
+    min_times = 3,
+    max_tokens = 3000
+  ) %>%
+  step_tfidf(text) %>%
+  step_zv(all_predictors())
+  
+
+workflow_m4b <- workflow() %>%
+  add_recipe(recipe_m4b) %>%
+  add_model(model_m1)
+
+grid_m4b <- tibble(
+  penalty = c(0.008, 0.02),
+  mixture = c(1, 0.5)
+)
+lambdas <- c(0.1, 0.03, 0.01, 0.003)
+prob_cols <- paste0(".pred_", classes)
+
+cache_path <- "group2_cache.rds"
+use_cache <- file.exists(cache_path)
+
+if (use_cache) {
+  cached <- readRDS(cache_path)
+  stopifnot(
+    identical(as.integer(cached$train_ids), as.integer(train$row_id)),
+    identical(as.integer(cached$test_ids), as.integer(test$row_id))
+  )
+  pred_m4 <- cached$pred_m4
+  pred_m4b <- cached$pred_m4b
+  pred_emb <- cached$pred_emb
+  scores_m4 <- cached$scores_m4
+  scores_m4b <- cached$scores_m4b
+  scores_emb <- cached$scores_emb
+} else {
+  set.seed(123)
+  results_m4 <- tune_grid(
+    workflow_m4, resamples = folds, grid = grid_m4,
+    metrics = metric_set(accuracy, mn_log_loss),
+    control = control_grid(save_pred = TRUE)
+  )
+  scores_m4 <- score_models(results_m4)
+  best_m4 <- scores_m4 %>% slice(1) %>% select(penalty, mixture)
+  pred_m4 <- collect_predictions(results_m4, parameters = best_m4)
+  
+  set.seed(123)
+  results_m4b <- tune_grid(
+    workflow_m4b, resamples = folds, grid = grid_m4b,
+    metrics = metric_set(accuracy, mn_log_loss),
+    control = control_grid(save_pred = TRUE)
+  )
+  scores_m4b <- score_models(results_m4b)
+  best_m4b <- scores_m4b %>% slice(1) %>% select(penalty, mixture)
+  pred_m4b <- collect_predictions(results_m4b, parameters = best_m4b)
+
+  emb_train <- read_csv("bes2019_train_emb.csv")
+  emb_test <- read_csv("bes2019_test_emb.csv")
+
+  emb_cols <- setdiff(names(emb_train), "row_id")
+
+  # Align embeddings by respondent identifier
+  x_emb <- as.matrix(
+    emb_train[match(train$row_id, emb_train$row_id), emb_cols]
+  )
+
+  x_test_emb <- as.matrix(
+    emb_test[match(test$row_id, emb_test$row_id), emb_cols]
+  )
+
+  stopifnot(
+    anyDuplicated(emb_train$row_id) == 0,
+    anyDuplicated(emb_test$row_id) == 0,
+    all(is.finite(x_emb)),
+    all(is.finite(x_test_emb))
+  )
+
+  # Cross-validation using the same folds as M4
+  lambdas <- c(0.1, 0.03, 0.01, 0.003)
+
+  pred_emb <- map_dfr(seq_len(nrow(folds)), function(j) {
+
+    val <- match(
+      assessment(folds$splits[[j]])$row_id,
+      train$row_id
+    )
+
+    mod <- glmnet::glmnet(
+      x_emb[-val, , drop = FALSE],
+      train$vote_2019[-val],
+      family = "multinomial",
+      alpha = 0,
+      lambda = lambdas
+    )
+
+    map_dfr(lambdas, function(lam) {
+
+      p <- predict(
+        mod,
+        newx = x_emb[val, , drop = FALSE],
+        s = lam,
+        type = "response"
+      )[, , 1]
+
+      prob <- as_tibble(p)
+      names(prob) <- paste0(".pred_", names(prob))
+
+      bind_cols(
+        tibble(
+          row_id = train$row_id[val],
+          id = folds$id[j],
+          vote_2019 = train$vote_2019[val],
+          lambda = lam,
+          .pred_class = colnames(p)[max.col(p)]
+        ),
+        prob
+      )
+    })
+  })
+
+  scores_emb <- pred_emb %>%
+    group_by(lambda, id) %>%
+    summarise(
+      f1 = macro_f1_strict(vote_2019, .pred_class),
+      .groups = "drop"
+    ) %>%
+    group_by(lambda) %>%
+    summarise(
+      mean_f1 = mean(f1),
+      .groups = "drop"
+    ) %>%
+    arrange(desc(mean_f1))
+}
+best_m4 <- scores_m4 %>% slice(1) %>% select(penalty, mixture)
+best_m4b <- scores_m4b %>% slice(1) %>% select(penalty, mixture)
+best_lambda <- scores_emb$lambda[1]
+```
+
+
+## 4. Ensemble selection
+
+The three models capture different aspects of the election responses: lexical features, short multiword expressions and semantic information from pretrained embeddings. We align their out-of-fold predictions by respondent identifier and validation fold, and combine their three class probabilities through soft voting.
+
+We compare 16 candidate weight combinations (increments of 0.25, plus equal thirds), restricting weights to be nonnegative and sum to one. The best observed combination assigns 25% to M4, 25% to the embeddings model and 50% to M4b.
+
+```{r}
+a <- pred_m4 %>%
+  mutate(row_id = train$row_id[.row]) %>%
+  arrange(row_id)
+b <- pred_emb %>%
+  filter(lambda == best_lambda) %>%
+  arrange(row_id)
+oof_c <- pred_m4b %>%
+  mutate(row_id = train$row_id[.row]) %>%
+  arrange(row_id)
+
+stopifnot(
+  nrow(a) == 2400, nrow(b) == 2400, nrow(oof_c) == 2400,
+  !anyDuplicated(a$row_id),
+  all(a$row_id == b$row_id), all(a$row_id == oof_c$row_id),
+  all(a$id == b$id), all(a$id == oof_c$id),
+  all(a$vote_2019 == b$vote_2019),
+  all(a$vote_2019 == oof_c$vote_2019)
+)
+
+p_a <- as.matrix(a[, prob_cols])
+p_b <- as.matrix(b[, prob_cols])
+p_c <- as.matrix(oof_c[, prob_cols])
+
+grid_blend3 <- expand_grid(
+  w_m4 = seq(0, 1, by = 0.25),
+  w_emb = seq(0, 1, by = 0.25),
+  w_m4b = seq(0, 1, by = 0.25)
+) %>%
+  filter(abs(w_m4 + w_emb + w_m4b - 1) < 1e-8) %>%
+  bind_rows(
+    tibble(
+      w_m4 = 1/3,
+      w_emb = 1/3,
+      w_m4b = 1/3
+    )
+  )
+
+scores_blend3 <- pmap_dfr(
+  grid_blend3,
+  function(w_m4, w_emb, w_m4b) {
+
+    p <- w_m4 * p_a +
+         w_emb * p_b +
+         w_m4b * p_c
+
+    tibble(
+      id = a$id,
+      truth = a$vote_2019,
+      prediction = classes[max.col(p, ties.method = "first")]
+    ) %>%
+      group_by(id) %>%
+      summarise(
+        f1 = macro_f1_strict(truth, prediction),
+        .groups = "drop"
+      ) %>%
+      summarise(
+        w_m4 = w_m4,
+        w_emb = w_emb,
+        w_m4b = w_m4b,
+        mean_f1 = mean(f1)
+      )
+  }
+) %>%
+  arrange(desc(mean_f1))
+
+knitr::kable(scores_blend3, digits = 3)
+```
+
+
+### Model comparison
+
+The exploratory sociodemographic and text-only models established the value of combining text and tabular covariates. The final three-model ensemble obtained a mean internal Macro-F1 of **0.702**, compared with 0.677 for M4, 0.674 for embeddings, 0.671 for M4b and 0.698 for the best two-model blend. The weights and hyperparameters were selected using the same cross-validation folds, so this is a model-selection score and may be optimistic. The blind test labels are not available.
+
+```{r}
+comparison <- tibble(
+  Model = c("Sociodemographics only (exploratory)",
+            "TF-IDF only (exploratory)",
+            "M4 — Unigrams + tabular",
+            "M4b — Unigrams + bigrams + tabular",
+            "Frozen embeddings + Ridge",
+            "Two-model blend (50/50)",
+            "Final three-model blend (25/25/50)"),
+  Macro_F1 = c(
+    0.476, 0.649, scores_m4$mean_f1[1], scores_m4b$mean_f1[1],
+    scores_emb$mean_f1[1],
+    scores_blend3 %>% filter(w_m4 == 0.5, w_emb == 0.5, w_m4b == 0) %>% pull(mean_f1),
+    scores_blend3 %>% filter(w_m4 == 0.25, w_emb == 0.25, w_m4b == 0.5) %>% pull(mean_f1)
+  )
+)
+knitr::kable(comparison, digits = 3)
+```
+
+
+## 5. Final fit and test predictions
+
+After selection, each component is refitted on all 2,400 labelled observations. We apply the resulting transformations and classifiers to the 600 unlabelled test observations and combine their class probabilities with the selected weights. The final predicted party is the one with the largest combined probability. No test labels or additional datasets enter the procedure.
+
+We export only the observation identifier and the exact predicted party label. The final checks ensure that the submission has 600 rows, two columns, all original test identifiers, and no missing or invalid labels.
+
+```{r}
+if (use_cache) {
+  p_m4_test <- cached$p_m4_test
+  p_emb_test <- cached$p_emb_test
+  p_m4b_test <- cached$p_m4b_test
+} else {
+  final_m4 <- finalize_workflow(workflow_m4, best_m4) %>% fit(data = train)
+  final_m4b <- finalize_workflow(workflow_m4b, best_m4b) %>% fit(data = train)
+  final_emb <- glmnet::glmnet(
+    x_emb, train$vote_2019, family = "multinomial", alpha = 0, lambda = lambdas
+  )
+  p_m4_test <- as.matrix(
+    predict(final_m4, new_data = test, type = "prob")[, prob_cols]
+  )
+  p_m4b_test <- as.matrix(
+    predict(final_m4b, new_data = test, type = "prob")[, prob_cols]
+  )
+  p_emb_test <- predict(
+    final_emb, newx = x_test_emb, s = best_lambda, type = "response"
+  )[, , 1]
+  p_emb_test <- p_emb_test[, classes, drop = FALSE]
+}
+
+stopifnot(
+  all(dim(p_m4_test) == c(600, 3)),
+  all(dim(p_emb_test) == c(600, 3)),
+  all(dim(p_m4b_test) == c(600, 3)),
+  all(is.finite(p_m4_test)),
+  all(is.finite(p_emb_test)),
+  all(is.finite(p_m4b_test))
+)
+
+p_final <- 0.25 * p_m4_test + 0.25 * p_emb_test + 0.50 * p_m4b_test
+
+predictions_finales <- tibble(
+  row_id = as.integer(test$row_id),
+  pred_label = classes[max.col(p_final, ties.method = "first")]
+)
+
+stopifnot(
+  nrow(predictions_finales) == 600,
+  identical(names(predictions_finales), c("row_id", "pred_label")),
+  anyDuplicated(predictions_finales$row_id) == 0,
+  setequal(predictions_finales$row_id, test$row_id),
+  !anyNA(predictions_finales),
+  all(predictions_finales$pred_label %in% classes)
+)
+
+write_csv(predictions_finales, "group2_bes2019_preds.csv")
+predictions_finales %>% count(pred_label)
+```
