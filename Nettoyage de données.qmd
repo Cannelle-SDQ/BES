@@ -1,0 +1,256 @@
+---
+title: "Groupe 2"
+format: html
+editor: visual
+---
+
+library(tidyverse)
+library(tidymodels)
+
+train <- read_csv("bes2019_train.csv")
+test <- read_csv("bes2019_test_features.csv")
+
+glimpse(train)
+summary(train)
+
+# Valeurs manquantes
+colSums(is.na(train))
+
+# Doublons hors identifiant
+sum(duplicated(select(train, -row_id)))
+
+# Distribution de la variable dépendante
+train %>%
+  count(vote_2019) %>%
+  mutate(prop = n / sum(n))
+
+# Modalités des variables qualitatives
+train %>%
+  select(where(is.character), -text) %>%
+  map(table)
+  
+
+clean_encoding <- function(x) {
+  x %>%
+    stringr::str_replace_all(stringr::fixed("Â£"), "£") %>%
+    stringr::str_replace_all(stringr::fixed("â€“"), "–") %>%
+    stringr::str_replace_all(stringr::fixed("â€™"), "'") %>%
+    stringr::str_squish()
+}
+
+train <- train %>%
+  mutate(across(where(is.character), clean_encoding))
+
+test <- test %>%
+  mutate(across(where(is.character), clean_encoding))
+  
+
+library(tidymodels)
+
+train <- train %>%
+  mutate(
+    row_id = as.integer(row_id),
+    vote_2019 = factor(vote_2019)
+  )
+
+set.seed(123)
+
+folds <- vfold_cv(
+  train,
+  v = 5,
+  strata = vote_2019
+)
+
+saveRDS(folds, "folds.rds")
+
+# Premier modèle de référence
+library(glmnet)
+
+recipe_m1 <- recipe(vote_2019 ~ ., data = train) %>%
+  update_role(row_id, new_role = "id") %>%
+  step_rm(text, word_count, any_of("countryW18")) %>%
+  step_novel(all_nominal_predictors()) %>%
+  step_normalize(all_numeric_predictors()) %>%
+  step_dummy(all_nominal_predictors()) %>%
+  step_zv(all_predictors())
+  
+model_m1 <- multinom_reg(
+  penalty = tune(),
+  mixture = tune()
+) %>%
+  set_engine("glmnet") %>%
+  set_mode("classification")
+  
+workflow_m1 <- workflow() %>%
+  add_recipe(recipe_m1) %>%
+  add_model(model_m1)
+  
+# optimisationd des hyperparamètres
+grid_m1 <- tidyr::crossing(
+  penalty = 10^seq(-5, -1, length.out = 12),
+  mixture = c(0, 0.5, 1)
+)
+
+set.seed(123)
+
+results_m1 <- tune_grid(
+  workflow_m1,
+  resamples = folds,
+  grid = grid_m1,
+  metrics = metric_set(f_meas, accuracy),
+  control = control_grid(save_pred = TRUE)
+)
+
+show_best(
+  results_m1,
+  metric = "f_meas",
+  n = 10
+)
+
+# Examiner la matrice de confusion
+best_m1 <- select_best(
+  results_m1,
+  metric = "f_meas"
+)
+
+pred_m1 <- collect_predictions(
+  results_m1,
+  parameters = best_m1
+)
+
+conf_mat(
+  pred_m1,
+  truth = vote_2019,
+  estimate = .pred_class
+)
+
+conf_mat(
+  pred_m1,
+  truth = vote_2019,
+  estimate = .pred_class
+) %>%
+  autoplot(type = "heatmap")
+  
+# Examiner les performances du Lasso
+pred_m1 %>%
+  group_by(id) %>%
+  f_meas(
+    truth = vote_2019,
+    estimate = .pred_class,
+    estimator = "macro"
+  )
+  
+# Corriger notre métrique d'évaluation
+macro_f1_strict <- function(truth, prediction) {
+
+  classes <- c(
+    "Conservative",
+    "Labour",
+    "Liberal Democrat"
+  )
+
+  mat <- table(
+    factor(truth, levels = classes),
+    factor(prediction, levels = classes)
+  )
+
+  tp <- diag(mat)
+  fp <- colSums(mat) - tp
+  fn <- rowSums(mat) - tp
+
+  denominator <- 2 * tp + fp + fn
+
+  f1 <- ifelse(
+    denominator == 0,
+    0,
+    (2 * tp) / denominator
+  )
+
+  mean(f1)
+}
+
+score_models <- function(results) {
+
+  collect_predictions(results) %>%
+    group_by(.config, penalty, mixture, id) %>%
+    summarise(
+      macro_f1 = macro_f1_strict(
+        vote_2019,
+        .pred_class
+      ),
+      .groups = "drop"
+    ) %>%
+    group_by(.config, penalty, mixture) %>%
+    summarise(
+      mean_f1 = mean(macro_f1),
+      std_err = sd(macro_f1) / sqrt(n()),
+      .groups = "drop"
+    ) %>%
+    arrange(desc(mean_f1))
+}
+
+scores_m1 <- score_models(results_m1)
+
+head(scores_m1, 10)
+
+# Examiner la nouvelle matrice de confusion
+best_m1 <- scores_m1 %>%
+  slice(1) %>%
+  select(penalty, mixture)
+
+pred_m1 <- collect_predictions(
+  results_m1,
+  parameters = best_m1
+)
+
+conf_mat(
+  pred_m1,
+  truth = vote_2019,
+  estimate = .pred_class
+)
+
+
+library(textrecipes)
+
+# Prétraitement
+recipe_m2 <- recipe(vote_2019 ~ text, data = train) %>%
+  step_tokenize(text) %>%
+  step_tokenfilter(
+    text,
+    min_times = 3,
+    max_tokens = 3000
+  ) %>%
+  step_tfidf(text)
+
+# Workflow
+workflow_m2 <- workflow() %>%
+  add_recipe(recipe_m2) %>%
+  add_model(model_m1)
+
+# Validation croisée
+set.seed(123)
+
+results_m2 <- tune_grid(
+  workflow_m2,
+  resamples = folds,
+  grid = grid_m1,
+  metrics = metric_set(f_meas, accuracy),
+  control = control_grid(save_pred = TRUE)
+)
+
+# Évaluation corrigée
+scores_m2 <- score_models(results_m2)
+
+head(scores_m2, 10)
+
+export_oof <- function(predictions, filename) {
+  predictions %>%
+    mutate(row_id = train$row_id[.row]) %>%
+    select(row_id, id, vote_2019, starts_with(".pred_")) %>%
+    arrange(row_id) %>%
+    write_csv(filename)
+}
+
+export_oof(pred_m1, "M1_oof_predictions.csv")
+export_oof(pred_m2, "M2_oof_predictions.csv")
+
