@@ -1,0 +1,75 @@
+---
+title: "Group project"
+format: html
+editor: visual
+---
+
+## Quarto
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+
+## Running Code
+
+ZHIOAHIO
+
+You can add options to executable code like this
+
+```{r}
+library(glmnet)
+library(dplyr)
+library(keras)
+
+bes_train <- read.csv("C:/Users/Gaspard/Documents/2 - Institut Polytechnique Paris (2026-2027)/2 - Semestre 1/Computational Social Science (Taylor)/2 - Exercise/Class 10/week10_data/week10_data/bes2019_train.csv", header = TRUE, sep = ",")
+
+bes_test <- read.csv("C:/Users/Gaspard/Documents/2 - Institut Polytechnique Paris (2026-2027)/2 - Semestre 1/Computational Social Science (Taylor)/2 - Exercise/Class 10/week10_data/week10_data/bes2019_test_features.csv", header = TRUE, sep = ",")
+
+bes2019_test_emb <- read.csv("C:/Users/Gaspard/Documents/2 - Institut Polytechnique Paris (2026-2027)/2 - Semestre 1/Computational Social Science (Taylor)/2 - Exercise/Class 10/week10_embed/bes2019_test_emb.csv", header = TRUE, sep = ",")
+
+bes2019_train_emb <- read.csv("C:/Users/Gaspard/Documents/2 - Institut Polytechnique Paris (2026-2027)/2 - Semestre 1/Computational Social Science (Taylor)/2 - Exercise/Class 10/week10_embed/bes2019_train_emb.csv", header = TRUE, sep = ",")
+```
+
+```{r}
+# merging both
+train_bes_joined <- dplyr::left_join(bes_train, bes2019_train_emb, by = "row_id")
+test_bes_joined <- dplyr::left_join(bes_test, bes2019_test_emb, by = "row_id")
+```
+
+```{r}
+# Multilater perceptron
+# install_keras() - might have to restart R if you need to run this line
+x_train_nn <- scale(model.matrix(grav ~ . - 1, data = train_bes_joined))
+x_test_nn  <- scale(model.matrix(grav ~ . - 1, data = test_bes_joined))
+
+y_train_nn <- to_categorical(as.numeric(train_data$grav) - 1, num_classes = 3)
+y_test_nn  <- to_categorical(as.numeric(test_data$grav) - 1, num_classes = 3)
+
+model <- keras_model_sequential() %>% 
+  layer_dense(units = 64, activation = "relu", input_shape = ncol(x_train_nn)) |> 
+  layer_dropout(rate = 0.3) |>
+  layer_dense(units = 32, activation = "relu") |>
+  layer_dense(units = 4, activation = "softmax")
+
+model |> compile(
+  loss = "categorical_crossentropy",
+  optimizer = tf$keras$optimizers$legacy$RMSprop(),
+  # optimizer = optimizer_rmsprop(),
+  metrics = c('accuracy')
+)
+
+history <- model |> fit(
+  x_train_nn, y_train_nn, 
+  epochs = 30, 
+  batch_size = 128, 
+  validation_split = 0.2
+)
+
+nn_pred_probs <- model |> predict(x_test_nn)
+nn_predictions_indices <- apply(nn_pred_probs, 1, which.max)
+
+target_levels <- levels(test_data$grav)
+
+nn_predictions <- factor(target_levels[nn_predictions_indices], 
+  levels = target_levels)
+
+nn_cm <- confusionMatrix(nn_predictions, test_data$grav, mode = "everything")
+```
